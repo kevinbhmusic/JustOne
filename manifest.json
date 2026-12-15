@@ -1,0 +1,31 @@
+{
+  "name": "JUST ONE",
+  "short_name": "JUST ONE",
+  "description": "Modo Adivinador y Pizarra para jugar a JUST ONE.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#E62E8A",
+  "icons": [
+    {
+      "src": "./logos/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logos/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logos/logo-just-one.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
