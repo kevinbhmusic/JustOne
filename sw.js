@@ -1,4 +1,4 @@
-const CACHE_NAME = "just-one-pwa-v17";
+const CACHE_NAME = "just-one-pwa-v20";
 const ASSETS = [
   "./",
   "./index.html",
