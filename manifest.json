@@ -1,0 +1,11 @@
+{
+  "name": "JUST ONE",
+  "short_name": "JUST ONE",
+  "description": "Modo Adivinador y Pizarra para jugar a JUST ONE.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#E62E8A"
+}
