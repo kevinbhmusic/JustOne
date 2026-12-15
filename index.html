@@ -1,0 +1,2560 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>JUST ONE</title>
+  <meta name="theme-color" content="#E62E8A" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAIDklEQVR4nO2dMbLcRBCG+1FcgNC4ysmzYxIIfBAnHIDiAiQcwAkXoDgAiQ/iABLH5iWuMg45whKAyrIs7Uqjmeme/r8v1tsnaf5vukfSau8ul8vFAET5wnsHADxBAJAGAUAaBABpEACkQQCQBgFAGgQAaRAApEEAkOZL7x04w6P75967AP/z4eG19y4UcTfKs0CEfTxGkCK0AIQ+D1FlCCkAwc9LNBFCCUDwdYgiQggBCL4u3iK4CkDwYcJLBLf7AIQf5njloXsFIPhwi57VoGsFIPywh5456VYBWh6U90JKmdHHtYsAtU8SgY/LaGPdXIBaJ4TQj8cIY99UgBongOCPT+QcNBPg7EET/HxEzEQTAc4cKMHPT6R8VL8MGungICZnxrn2IruqAIQf9hJFAvdvhBF8Xaax97xBWm0NUHIQe8L/4ZtfSnYHAvHozU+3t2mUn1tUEaD2zhP6vFyTwUMCl6dBCb8u18bXox0+LUDN/o3wa1BznM/mr3sF2LKc8GuxNd69q8ApAY7aR/hhTi0JzlSBbhWA8MMa3pWgWIAqDzgRfrA6OSjNY5cKwM0uKKFHbooE4KuNEJGSXDavAPT+sAevtQCvRwdpDgtwpMzQ+0MNjuToaBtEBQBpEACkaSYA7Q/UpFWeqAAgzSEBal7/3/MlCdChZh6O5JQKANI0EYD+H1rQIleuX4p/9OYnmTvC3/7z2+G/+fOrHxrsSTw822H3t0JklKAk7Hs/J5sU3mtBdwHMckhQK/RH/s/oMniH3yyIAGZjStAr9Hv+/2gyRAi/WSABzMaRoCT4D6/+Ovw39y+e7t522qcRRIgSfrOD7wXae3317Go9qgR7g18S9r3slSKqCGfDXzuDIQX45LMCyLAn+C1Dv8UeGSKI4HGTK40Anjx+8uzmNh7BX7JHhPfv3nbYk/bUzmCoNUAkroU/QujnzPdnS4bHT56lkaAmCLDCVvijBX+NaR/XRECCz+FZoBmPnzwbOvxztvb32jEqQgX4nyzBn0M1uA0VwHKGf861aqCOvADZwz+BBOtIt0Brg58t+HO2WiLldki2AqiFf87acapWAkkBvMN/5BmfViDBf8gJECX8SBADOQGW9Ar//YunIUK/RKXt20JKAK/ZbSv4EYUw06oCMgJ4tD5RZ/0lyq2QhABe4d+7XQRRVCWQEGBJ6y+slIY5ogTZSS9Az1msRoC9JViSvQqkF2BJi1mudgvjKYFaFUgtwHL2ahX+FkSSIHMVkH4W6AzRWhUoI20FaDn7K4RfpQqkFaAlan1yZlIKkHW28ibjeU0pwJIWM7ZCFVA4RgkBALZIJ0CPS589PjsK2RfD6QTojYIEmUGAxjy8+gtJApNKgJ7tz57/kyX4mdsg7gQ3IEvwFUhVATyZQk/4xwIBKkL4xwMBQJo0AngtgFXIuhBOIwBACQgA0iAASIMAIA0CgDQIANIgAEiDACANAoA0CADSIABIgwAgTRoBlj/zqfD2tp4sz2eWn1VNIwBACQgA0iAASIMAIE0qAVgItyHrAtgsmQAAR0EAkCadALRBdcnc/pglFADgCBICUAXKUDhvKQXIVqajkPG8phQAYC9pBWAxfI7si9+JtAIA7CG1AJGqwNF3lXq+21Rl9jdLLsAaI0gQKfzZSS9AtNnrVrijvdU62vmrTXoB1vCe5aL+ppj3efFA4jfC3r97+9n77O9fPHUNnHfYl6yFP/vsbyZUAdYGU3HGW0M1/GZCApjpDOpZlM6TlABrqFcB9eOXE4BW6CPKrc+EnABmSGBG+CckBTDTloDwf0TiMugWW5dHzeJdpqzBluCq4TcTrgATW4OfrRoQ/nXkBTDLLwHh30a6BZqz1g6Zjd0SXROY8P8HFWDG+3dv01SDa7M+4f8IFWCFkasBs/4xEGCDLQnMPg1ZBBn2VCfCv87d5XK57N340f3zXdt9eHhdvENL7l7+Ue2zSvn61+9vbuMhwp7g//3j7x325DqXn7+r9lm1MxhSgAihX2OPCGZtZdi7FokQ/DXOypBegKjhn7NXhDklUpQsvKMGf84ZCVILMEL455SI0IoRgj+nVILaGQyzCB4t/Gafhs5DhtFCP+fu5R9V1walhBBgxPAv6SXDyKFfEkECdwEyhH/JWkhLpMgU9i28JXAVIGP4t1AIcymeEjR5FGLvQgXgCC1yxbNAIM0hAbLd4YU41MzDkZxSAUCaZgKwDoCatMoTFQCkQQCQ5rAARxYYtEFQgyM5OnqhhgoA0jQXYMte72dAIBZbeWjdRRQJUPN+AEAtSnLZpQViLQAl9MhNsQA1qgBtEJjVyUFpHrstglkLwBpevf/EKQGOWocEMKdW+M90I90vgyIBmPnP/BOnBah5RQgJNKg5zmfz53Ij7JrlSJCba+PrcbXw0GtRrlGy83vs5XsD47NnUmuVn1tUE8DM7yBgbDxz4/5WiOngEUGPCDdIq64BzoQ4wsmAfpwZ75qTZfVFMBLALaKE36zyGmDO2TDTEuUjYiaaCWBWZ0ZHhPGJnIOmApjVa2sQYTxGGPvmApjV7+2RIS6jjXUXAczaLnARwo/Rx7WbAGZc5YH99JrUuj4LxEwNe+iZk64VYA7VAJZ4TJBur0WhGsAcrzy4VYA5VANdvCfCEAJMIIIO3sGfCCXABCLkJUrwJ0IKMIEIeYgW/InQAsxBhvGIGvo5wwiwBlLEYYSwrzG0AABn4fXoIA0CgDQIANIgAEiDACANAoA0CADSIABIgwAgzb9drvbmyDqRewAAAABJRU5ErkJggg==" />
+
+  
+  <style>
+
+.app-view {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity;
+}
+.app-view.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* === ESTILOS INTRO === */
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      margin: 0;
+      padding: 0;
+    } #view-intro {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #FFFFFF;
+      font-family: "Arial Rounded MT Bold", "Helvetica Rounded", "Trebuchet MS", "Segoe UI", sans-serif;
+      user-select: none;
+    }
+
+    /* ================= FONDO CON RAYOS RADIALES IDENTICOS ================= */
+    .bg-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background: #FFFFFF;
+      pointer-events: none;
+    }
+
+    .bg-rays {
+      position: absolute;
+      top: 40%;
+      left: 50%;
+      width: 240vmax;
+      height: 240vmax;
+      transform: translate(-50%, -50%);
+      background: conic-gradient(
+        from -22deg,
+        #FFFFFF 0deg 14deg,
+        rgba(104, 198, 42, 0.58) 24deg 40deg,
+        #FFFFFF 48deg 58deg,
+        rgba(247, 152, 24, 0.60) 66deg 82deg,
+        #FFFFFF 90deg 102deg,
+        rgba(240, 44, 136, 0.56) 110deg 126deg,
+        #FFFFFF 134deg 146deg,
+        rgba(136, 72, 184, 0.54) 154deg 168deg,
+        #FFFFFF 176deg 188deg,
+        rgba(22, 142, 232, 0.60) 196deg 212deg,
+        #FFFFFF 220deg 232deg,
+        rgba(255, 206, 20, 0.60) 240deg 256deg,
+        #FFFFFF 264deg 276deg,
+        rgba(240, 44, 136, 0.64) 284deg 304deg,
+        #FFFFFF 312deg 326deg,
+        rgba(22, 142, 232, 0.60) 334deg 348deg,
+        #FFFFFF 355deg 360deg
+      );
+      filter: blur(22px);
+    }
+
+    .bg-center-mask {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        ellipse 66% 50% at 50% 42%,
+        rgba(255, 255, 255, 0.98) 0%,
+        rgba(255, 255, 255, 0.90) 56%,
+        rgba(255, 255, 255, 0.32) 86%,
+        rgba(255, 255, 255, 0.04) 100%
+      );
+    }
+
+    /* ================= CONTENEDOR FULLSCREEN PROPORCIONAL ================= */
+    #screen-home {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: max(1.6vh, env(safe-area-inset-top));
+      padding-bottom: max(2.2vh, calc(env(safe-area-inset-bottom) + 8px));
+      padding-left: max(2.8vw, env(safe-area-inset-left));
+      padding-right: max(2.8vw, env(safe-area-inset-right));
+      transform: translate3d(0, 0, 0);
+      backface-visibility: hidden;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #view-intro:not(.active) #screen-home {
+      transform: translate3d(0, 10px, 0);
+    }
+
+    /* ================= 1. LOGO JUST ONE (40% DE LA PANTALLA, DE BORDE A BORDE) ================= */
+    .zone-logo {
+      width: 100%;
+      height: 40vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+      filter: drop-shadow(0 10px 16px rgba(18, 28, 48, 0.18));
+    }
+
+    /* ================= 2. BOTONES PRINCIPALES GRANDES (35% CON MARGEN INFERIOR CLARO) ================= */
+    .zone-main-buttons {
+      width: 100%;
+      height: 35vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 2.2vh;
+      margin-bottom: 3.2vh;
+    }
+
+    .main-pill-btn {
+      position: relative;
+      width: 100%;
+      height: 15.2vh;
+      min-height: 88px;
+      border-radius: 999px;
+      border: 5px solid #FFFFFF;
+      padding: 0 4.5vw 0 4.5vw;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      color: #FFFFFF;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    /* Brillo superior curvo */
+    .main-pill-btn::before {
+      content: "";
+      position: absolute;
+      top: 4px;
+      left: 6vw;
+      right: 6vw;
+      height: 37%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.03) 100%);
+      pointer-events: none;
+    }
+
+    .main-pill-btn.guesser {
+      background: linear-gradient(180deg, #1E94EE 0%, #0C67C4 100%);
+      box-shadow:
+        0 7px 0 #084B94,
+        0 13px 20px rgba(12, 103, 196, 0.30),
+        inset 0 2px 2px rgba(255, 255, 255, 0.45);
+    }
+
+    .main-pill-btn.board {
+      background: linear-gradient(180deg, #F2318E 0%, #C8146A 100%);
+      box-shadow:
+        0 7px 0 #910A4B,
+        0 13px 20px rgba(200, 20, 106, 0.30),
+        inset 0 2px 2px rgba(255, 255, 255, 0.45);
+    }
+
+    .main-pill-btn:active {
+      transform: translateY(5px);
+    }
+
+    .main-pill-btn.guesser:active {
+      box-shadow: 0 2px 0 #084B94, 0 5px 10px rgba(12, 103, 196, 0.22);
+    }
+
+    .main-pill-btn.board:active {
+      box-shadow: 0 2px 0 #910A4B, 0 5px 10px rgba(200, 20, 106, 0.22);
+    }
+
+    .pill-icon-box {
+      width: min(17vw, 10vh);
+      height: min(17vw, 10vh);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .pill-icon-box svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.18));
+    }
+
+    .pill-sep {
+      width: 3px;
+      height: 62%;
+      background: rgba(255, 255, 255, 0.48);
+      border-radius: 3px;
+      margin: 0 3.8vw 0 3.2vw;
+      flex-shrink: 0;
+    }
+
+    .pill-text {
+      flex: 1;
+      text-align: center;
+      font-size: clamp(2.1rem, 8.6vw, 3.8rem);
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      text-shadow: 0 3px 4px rgba(0, 0, 0, 0.22);
+      white-space: nowrap;
+    }
+
+    /* ================= 3. FILA INFERIOR GRANDE (15% DE LA PANTALLA) ================= */
+    .zone-bottom {
+      width: 100%;
+      height: 15vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .bottom-grid {
+      width: 100%;
+      height: 13.5vh;
+      min-height: 78px;
+      display: flex;
+      align-items: stretch;
+      gap: 2.2vw;
+    }
+
+    .bottom-grid > .cards-box {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .bottom-grid > .devil-toggle-btn,
+    .bottom-grid > .reset-box {
+      width: auto;
+      height: 100%;
+      aspect-ratio: 1 / 1;
+      flex: 0 0 auto;
+      padding: 0;
+    }
+
+    /* Botón diablito (pack picante / polémico) en inicio */
+    .devil-toggle-btn {
+      position: relative;
+      border-radius: 28px;
+      border: 4.5px solid #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.15s ease, filter 0.15s ease;
+    }
+
+    .devil-toggle-btn::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 14%;
+      right: 14%;
+      height: 35%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.04) 100%);
+      pointer-events: none;
+    }
+
+    .devil-toggle-btn.is-off {
+      background: linear-gradient(180deg, #E7E1D8 0%, #CFC7BA 100%);
+      box-shadow:
+        0 6px 0 #9E9486,
+        0 10px 18px rgba(25, 36, 58, 0.14);
+      opacity: 0.78;
+    }
+
+    .devil-toggle-btn.is-on {
+      background: linear-gradient(180deg, #FF3B30 0%, #C91010 100%);
+      box-shadow:
+        0 6px 0 #8A0606,
+        0 10px 20px rgba(201, 16, 16, 0.36),
+        inset 0 2px 2px rgba(255, 255, 255, 0.48);
+      opacity: 1;
+    }
+
+    .devil-toggle-btn:active {
+      transform: translateY(4px);
+    }
+
+    .devil-toggle-btn.is-off:active {
+      box-shadow: 0 2px 0 #9E9486, 0 5px 10px rgba(25, 36, 58, 0.12);
+    }
+
+    .devil-toggle-btn.is-on:active {
+      box-shadow: 0 2px 0 #8A0606, 0 5px 10px rgba(201, 16, 16, 0.25);
+    }
+
+    .devil-icon {
+      width: 68%;
+      height: 68%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.22));
+    }
+
+    .devil-icon svg {
+      width: 100%;
+      height: 100%;
+    }
+
+
+    /* Tarjeta izquierda: Cartas restantes (solo texto limpio) */
+    .cards-box {
+      background: linear-gradient(180deg, #FAF5EC 0%, #EFE6D8 100%);
+      border: 4.5px solid #FFFFFF;
+      border-radius: 30px;
+      padding: 0 3.2vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow:
+        0 6px 0 #D2C7B6,
+        0 10px 18px rgba(25, 36, 58, 0.16);
+    }
+
+    .cards-info {
+      align-items: center;
+      text-align: center;
+    }
+
+    .cards-lbl {
+      font-size: clamp(1.15rem, 4.5vw, 1.75rem);
+      font-weight: 800;
+      color: #25324B;
+      margin-bottom: 4px;
+      white-space: nowrap;
+    }
+
+    .cards-val {
+      font-size: clamp(2.1rem, 8.2vw, 3.2rem);
+      font-weight: 900;
+      color: #1D283E;
+      line-height: 1.02;
+      white-space: nowrap;
+    }
+
+    /* Botón derecho: Reiniciar partida (solo símbolo centrado) */
+    .reset-box {
+      position: relative;
+      background: linear-gradient(180deg, #6FD029 0%, #3E9D0B 100%);
+      border: 4.5px solid #FFFFFF;
+      border-radius: 28px;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #FFFFFF;
+      box-shadow:
+        0 6px 0 #266A04,
+        0 10px 18px rgba(62, 157, 11, 0.28),
+        inset 0 2px 2px rgba(255, 255, 255, 0.42);
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .reset-box::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 14%;
+      right: 14%;
+      height: 35%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.03) 100%);
+      pointer-events: none;
+    }
+
+    .reset-box:active {
+      transform: translateY(4px);
+      box-shadow: 0 2px 0 #266A04, 0 5px 10px rgba(62, 157, 11, 0.20);
+    }
+
+    .reset-icon {
+      width: 64%;
+      height: 64%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.18));
+    }
+
+    .reset-icon svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .reset-sep {
+      width: 3px;
+      height: 62%;
+      background: rgba(255, 255, 255, 0.5);
+      border-radius: 2px;
+      margin: 0 2.2vw;
+      flex-shrink: 0;
+    }
+
+    .reset-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      text-align: left;
+      font-size: clamp(1.08rem, 4.4vw, 1.8rem);
+      font-weight: 900;
+      line-height: 1.05;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      text-shadow: 0 2px 3px rgba(0, 0, 0, 0.22);
+    }
+
+    /* Barra de confirmación de reinicio */
+    .confirm-bar {
+      display: none;
+      width: 100%;
+      height: 13.5vh;
+      min-height: 78px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3vw;
+      background: linear-gradient(180deg, #FAF5EC 0%, #EFE6D8 100%);
+      border: 4.5px solid #FFFFFF;
+      border-radius: 30px;
+      padding: 0 3.5vw;
+      color: #1D283E;
+      box-shadow: 0 6px 0 #D2C7B6, 0 10px 18px rgba(25, 36, 58, 0.16);
+    }
+
+    .confirm-bar.open {
+      display: flex;
+    }
+
+    .confirm-question {
+      flex: 1;
+      text-align: center;
+      font-size: clamp(1.25rem, 5.1vw, 2.05rem);
+      font-weight: 900;
+      line-height: 1.08;
+      color: #1D283E;
+    }
+
+    .confirm-btns {
+      display: flex;
+      gap: 2.2vw;
+      height: 78%;
+      flex-shrink: 0;
+    }
+
+    .btn-c-yes, .btn-c-no {
+      position: relative;
+      height: 100%;
+      min-width: clamp(74px, 19vw, 115px);
+      border: 4px solid #FFFFFF;
+      border-radius: 22px;
+      padding: 0 4vw;
+      font-family: inherit;
+      font-size: clamp(1.4rem, 5.8vw, 2.2rem);
+      font-weight: 900;
+      cursor: pointer;
+      color: #FFFFFF;
+      text-shadow: 0 2px 3px rgba(0, 0, 0, 0.22);
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .btn-c-yes::before, .btn-c-no::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 12%;
+      right: 12%;
+      height: 36%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.36) 0%, rgba(255, 255, 255, 0.03) 100%);
+      pointer-events: none;
+    }
+
+    /* Botón Sí en VERDE */
+    .btn-c-yes {
+      background: linear-gradient(180deg, #6FD029 0%, #3E9D0B 100%);
+      box-shadow: 0 5px 0 #266A04, 0 8px 14px rgba(62, 157, 11, 0.28);
+    }
+
+    .btn-c-yes:active {
+      transform: translateY(4px);
+      box-shadow: 0 2px 0 #266A04;
+    }
+
+    /* Botón No en ROSA */
+    .btn-c-no {
+      background: linear-gradient(180deg, #F2318E 0%, #C8146A 100%);
+      box-shadow: 0 5px 0 #910A4B, 0 8px 14px rgba(200, 20, 106, 0.28);
+    }
+
+    .btn-c-no:active {
+      transform: translateY(4px);
+      box-shadow: 0 2px 0 #910A4B;
+    }
+  
+
+/* === ESTILOS ADIVINADOR === */
+
+    :root {
+      --c1-yellow: #F7C800;
+      --c2-green: #43B02A;
+      --c3-pink: #E62E8A;
+      --c4-blue: #0085CA;
+      --c5-orange: #F37021;
+      --ink: #1A1D24;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      margin: 0;
+      padding: 0;
+    } #view-adivinador {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: #FFFFFF;
+      user-select: none;
+    }
+
+    .official-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F7F7F7 65%, #EAEAEA 100%);
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .ray {
+      position: absolute;
+      width: 300px;
+      height: 22px;
+      border-radius: 999px;
+      filter: blur(11px);
+      opacity: 0.42;
+    }
+    .ray.r1 { background: var(--c1-yellow); top: 8%; left: -60px; transform: rotate(22deg); }
+    .ray.r2 { background: var(--c4-blue); top: 20%; right: -60px; transform: rotate(-18deg); }
+    .ray.r3 { background: var(--c2-green); bottom: 24%; left: -50px; transform: rotate(-24deg); }
+    .ray.r4 { background: var(--c3-pink); bottom: 10%; right: -60px; transform: rotate(20deg); }
+    .ray.r5 { background: var(--c5-orange); top: 48%; left: -70px; transform: rotate(10deg); }
+
+    #view-adivinador .screen {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: max(12px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+    }
+
+    /* ================= LOGO DE LA INTRO EN REVERSO ================= */
+    .back-logo-wrap {
+      width: 100%;
+      max-width: 330px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .back-logo-svg {
+      width: 100%;
+      height: auto;
+      overflow: visible;
+      filter: drop-shadow(0 8px 14px rgba(18, 28, 48, 0.18));
+    }
+
+    /* ================= BARRA SUPERIOR XXL ================= */
+    .header-controls {
+      display: grid;
+      grid-template-columns: 1fr 1.28fr 1fr;
+      align-items: stretch;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-top-huge {
+      min-height: 86px;
+      background: #FFFFFF;
+      border: 4.5px solid var(--ink);
+      border-radius: 24px;
+      padding: 8px 8px;
+      font-size: clamp(1.55rem, 5.5vw, 2.05rem);
+      font-weight: 900;
+      color: var(--ink);
+      cursor: pointer;
+      box-shadow: 0 7px 0 var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      line-height: 1.02;
+      text-align: center;
+    }
+
+    .btn-top-huge.btn-home-big {
+      font-size: clamp(1.75rem, 6.4vw, 2.3rem);
+    }
+
+    .btn-top-huge.btn-home-big .icon-svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    .btn-top-huge:active {
+      transform: translateY(4px);
+      box-shadow: 0 3px 0 var(--ink);
+    }
+
+    .icon-svg {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .score-pills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .pill-stat {
+      min-height: 86px;
+      background: #FFFFFF;
+      border: 4.5px solid var(--ink);
+      border-radius: 24px;
+      padding: 6px 4px;
+      box-shadow: 0 7px 0 var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .pill-stat .lbl {
+      font-size: clamp(0.82rem, 2.8vw, 1rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      opacity: 0.9;
+      margin-bottom: 4px;
+    }
+
+    .pill-stat .val {
+      font-size: clamp(2.35rem, 8.5vw, 3.1rem);
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .pill-stat.deck { background: #FFF5C2; color: #1A1D24; }
+    .pill-stat.pts { background: #D7F7D2; color: #0F5907; }
+
+    /* ================= PANTALLA 2: MODO ADIVINADOR ================= */
+    .card-arena {
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1600px;
+      padding: 2px 4px;
+    }
+
+    .card-flipper {
+      width: 100%;
+      max-width: 100%;
+      height: 96%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+
+    .card-flipper.is-hidden {
+      transform: rotateY(180deg);
+    }
+
+    .official-card {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: #FFFFFF;
+      border-radius: 28px;
+      border: 4.5px solid #D2D7E0;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+      padding: 10px 10px 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .official-card-front { gap: 6px; }
+
+    .official-row {
+      flex: 1;
+      min-height: 0;
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding-left: 42px;
+    }
+
+    .word-box {
+      width: 100%;
+      height: 90%;
+      background: #FFFFFF;
+      border: 4.5px solid var(--row-c);
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 12px 0 46px;
+      box-shadow: 0 3px 7px rgba(0,0,0,0.05);
+    }
+
+    .tri-marker {
+      position: absolute;
+      left: -2px;
+      top: 50%;
+      transform: translateY(-48%);
+      width: 88px;
+      height: 82px;
+      z-index: 2;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 8px;
+      filter: drop-shadow(0 3px 5px rgba(0,0,0,0.22));
+    }
+
+    .tri-marker svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .tri-num {
+      position: relative;
+      z-index: 2;
+      font-size: clamp(2.15rem, 7.2vw, 2.75rem);
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1;
+      text-shadow: 0 2px 0 rgba(0,0,0,0.18);
+    }
+
+    .official-row[data-idx="0"] { --row-c: var(--c1-yellow); }
+    .official-row[data-idx="1"] { --row-c: var(--c2-green); }
+    .official-row[data-idx="2"] { --row-c: var(--c3-pink); }
+    .official-row[data-idx="3"] { --row-c: var(--c4-blue); }
+    .official-row[data-idx="4"] { --row-c: var(--c5-orange); }
+
+    .word-label {
+      font-size: clamp(1.85rem, 7.6vw, 2.75rem);
+      font-weight: 900;
+      color: var(--ink);
+      text-align: center;
+      line-height: 1.04;
+      letter-spacing: -0.4px;
+      word-break: break-word;
+    }
+
+    .card-tap-caption {
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #828A99;
+      flex-shrink: 0;
+    }
+
+    .official-card-back {
+      transform: rotateY(180deg);
+      background:
+        repeating-conic-gradient(
+          from 15deg at 50% 50%,
+          #FFFFFF 0deg 22deg,
+          rgba(247, 200, 0, 0.25) 22deg 30deg,
+          #FFFFFF 30deg 52deg,
+          rgba(0, 133, 202, 0.22) 52deg 60deg,
+          #FFFFFF 60deg 82deg,
+          rgba(230, 46, 138, 0.22) 82deg 90deg,
+          #FFFFFF 90deg 112deg,
+          rgba(67, 176, 42, 0.22) 112deg 120deg,
+          #FFFFFF 120deg 142deg,
+          rgba(243, 112, 33, 0.25) 142deg 150deg
+        );
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .back-box {
+      width: 100%;
+      max-width: 360px;
+      background: rgba(255,255,255,0.96);
+      border: 4px solid #E5D49B;
+      border-radius: 28px;
+      padding: 24px 18px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+    .back-box p {
+      margin-top: 12px;
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: #4A5160;
+    }
+
+    .bottom-actions {
+      display: grid;
+      grid-template-columns: 1fr 0.88fr 1fr;
+      gap: 10px;
+      width: 100%;
+      margin: 10px auto 0;
+      flex-shrink: 0;
+    }
+
+    .huge-action-btn {
+      min-height: 126px;
+      border: 4.5px solid var(--ink);
+      border-radius: 26px;
+      padding: 12px 6px;
+      font-size: clamp(1.65rem, 6.2vw, 2.15rem);
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 0 8px 0 var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      line-height: 1.05;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .huge-action-btn:active {
+      transform: translateY(5px);
+      box-shadow: 0 3px 0 var(--ink);
+    }
+
+    .huge-action-btn.success { background: var(--c2-green); color: #FFFFFF; }
+    .huge-action-btn.pass { background: var(--c1-yellow); color: var(--ink); }
+    .huge-action-btn.fail { background: #E62E5C; color: #FFFFFF; }
+
+    .huge-action-btn small {
+      font-size: clamp(1.38rem, 5.1vw, 1.75rem);
+      font-weight: 900;
+      opacity: 1;
+      letter-spacing: -0.3px;
+      line-height: 1.05;
+    }
+
+    /* ================= CUADRO FINAL CENTRADO (PROPORCIÓN CUADRADA GRANDE) ================= */
+    .results-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 40;
+      background: rgba(26, 29, 36, 0.86);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .results-backdrop.visible { display: flex; }
+
+    .results-panel {
+      --tier-bg: #FFF9DB;
+      --tier-accent: #F7C800;
+      --tier-text: #1A1D24;
+      --tier-badge-text: #1A1D24;
+
+      background: var(--tier-bg);
+      border: 5.5px solid var(--ink);
+      border-radius: 34px;
+      width: min(94vw, 520px);
+      min-height: min(92vw, 520px);
+      max-height: 86vh;
+      padding: 30px 24px;
+      text-align: center;
+      box-shadow: 0 14px 0 var(--ink), 0 26px 56px rgba(0,0,0,0.45);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 34px;
+    }
+
+    .results-top-group {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .results-big-score {
+      font-size: clamp(5.8rem, 23vw, 8.2rem);
+      font-weight: 900;
+      line-height: 0.92;
+      letter-spacing: -3px;
+      color: var(--tier-text);
+    }
+
+    .results-big-score .score-slash {
+      font-size: 0.54em;
+      opacity: 0.55;
+      margin-left: 2px;
+    }
+
+    .results-badge {
+      display: inline-block;
+      max-width: 100%;
+      background: var(--tier-accent);
+      color: var(--tier-badge-text);
+      border: 4px solid var(--ink);
+      border-radius: 22px;
+      padding: 12px 22px;
+      font-size: clamp(1.55rem, 6vw, 2.2rem);
+      font-weight: 900;
+      line-height: 1.12;
+      box-shadow: 0 5px 0 var(--ink);
+    }
+
+    .results-msg {
+      font-size: clamp(1.22rem, 4.6vw, 1.55rem);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--tier-text);
+      max-width: 94%;
+    }
+
+    .results-btn-stack {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .btn-modal-action {
+      width: 100%;
+      min-height: 82px;
+      border: 4.5px solid var(--ink);
+      border-radius: 24px;
+      padding: 14px 20px;
+      font-size: clamp(1.7rem, 6.2vw, 2.15rem);
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 0 7px 0 var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      line-height: 1.05;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+
+    .btn-modal-action:active {
+      transform: translateY(4px);
+      box-shadow: 0 3px 0 var(--ink);
+    }
+
+    .btn-modal-action.primary {
+      background: var(--c2-green);
+      color: #FFFFFF;
+    }
+
+    .btn-modal-action.secondary {
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+
+    .btn-modal-action .icon-svg {
+      width: 32px;
+      height: 32px;
+    }
+  
+
+/* === ESTILOS PIZARRA === */
+
+    :root {
+      --c1-yellow: #F7C800;
+      --c2-green: #43B02A;
+      --c3-pink: #E62E8A;
+      --c4-blue: #0085CA;
+      --c5-orange: #F37021;
+      --ink: #1A1D24;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      margin: 0;
+      padding: 0;
+    } #view-pizarra {
+      width: 100%;
+      min-height: 100%;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: #FFFFFF;
+      user-select: none;
+    }
+
+    .official-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F7F7F7 65%, #EAEAEA 100%);
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .ray {
+      position: absolute;
+      width: 300px;
+      height: 22px;
+      border-radius: 999px;
+      filter: blur(11px);
+      opacity: 0.42;
+    }
+    .ray.r1 { background: var(--c1-yellow); top: 8%; left: -60px; transform: rotate(22deg); }
+    .ray.r2 { background: var(--c4-blue); top: 20%; right: -60px; transform: rotate(-18deg); }
+    .ray.r3 { background: var(--c2-green); bottom: 24%; left: -50px; transform: rotate(-24deg); }
+    .ray.r4 { background: var(--c3-pink); bottom: 10%; right: -60px; transform: rotate(20deg); }
+    .ray.r5 { background: var(--c5-orange); top: 48%; left: -70px; transform: rotate(10deg); }
+
+    .screen {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      padding: max(12px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+    }
+
+    .btn-top-huge {
+      min-height: 86px;
+      background: #FFFFFF;
+      border: 4.5px solid var(--ink);
+      border-radius: 24px;
+      padding: 10px 16px;
+      font-size: clamp(1.3rem, 4.8vw, 1.7rem);
+      font-weight: 900;
+      color: var(--ink);
+      cursor: pointer;
+      box-shadow: 0 7px 0 var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      line-height: 1.05;
+      text-align: center;
+    }
+
+    .btn-top-huge:active {
+      transform: translateY(4px);
+      box-shadow: 0 3px 0 var(--ink);
+    }
+
+    .icon-svg {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    /* ================= PANTALLA 3: MODO PIZARRA FULLSCREEN + MÁRGENES SEGUROS ================= */
+    #screen-board {
+      justify-content: space-between;
+      gap: 14px;
+      padding-top: max(22px, calc(env(safe-area-inset-top) + 12px));
+      padding-bottom: max(22px, calc(env(safe-area-inset-bottom) + 14px));
+      padding-left: max(16px, calc(env(safe-area-inset-left) + 10px));
+      padding-right: max(16px, calc(env(safe-area-inset-right) + 10px));
+    }
+
+    .board-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .board-topbar .btn-top-huge {
+      flex: 1;
+      min-width: 0;
+      min-height: 92px;
+      padding: 12px 16px;
+      font-size: clamp(1.65rem, 6.2vw, 2.2rem);
+    }
+    .board-topbar .btn-top-huge .icon-svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    .board-center-stage {
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px 3px 10px 3px;
+    }
+
+    .easel-box {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      isolation: isolate;
+      background: #FFFFFF;
+      border: 5px solid var(--ink);
+      border-radius: 28px;
+      box-shadow: 0 7px 0 var(--ink), inset 0 0 0 8px #F3F5F8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 24px;
+      cursor: text;
+      overflow: hidden;
+    }
+
+    .easel-box::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 12px;
+      border-radius: 20px;
+      background:
+        radial-gradient(ellipse at 18% 22%, rgba(247,200,0,.26), transparent 34%),
+        radial-gradient(ellipse at 82% 25%, rgba(0,133,202,.22), transparent 36%),
+        radial-gradient(ellipse at 25% 82%, rgba(67,176,42,.19), transparent 34%),
+        radial-gradient(ellipse at 82% 78%, rgba(230,46,138,.19), transparent 36%),
+        #F9FAFC;
+      filter: blur(22px);
+      opacity: .9;
+      pointer-events: none;
+    }
+
+    .clue-display-wrap {
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .clue-input {
+      width: 100%;
+      height: 100%;
+      border: none;
+      outline: none;
+      background: transparent;
+      text-align: center;
+      font-family: inherit;
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1.08;
+      padding: 0;
+      margin: 0;
+      caret-color: var(--c4-blue);
+      /* Texto inicial grande desde el primer carácter y placeholder bien visible */
+      font-size: clamp(3.1rem, 11.5vw, 4.6rem);
+    }
+
+    .clue-input::placeholder {
+      color: #929BAA;
+      font-weight: 900;
+      font-size: clamp(2.4rem, 8.8vw, 3.4rem);
+      line-height: 1.1;
+      opacity: 1;
+    }
+
+    @media (orientation: landscape) {
+      #screen-board {
+        flex-direction: row;
+        align-items: stretch;
+        gap: 16px;
+        padding-top: max(18px, calc(env(safe-area-inset-top) + 10px));
+        padding-bottom: max(22px, calc(env(safe-area-inset-bottom) + 12px));
+        padding-left: max(44px, calc(env(safe-area-inset-left) + 28px));
+        padding-right: max(44px, calc(env(safe-area-inset-right) + 28px));
+      }
+
+      .board-topbar {
+        flex-direction: column;
+        justify-content: space-between;
+        width: 152px;
+        flex-shrink: 0;
+        padding-bottom: 8px;
+      }
+
+      .board-topbar .btn-top-huge {
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        flex: 1;
+        flex-direction: column;
+        gap: 6px;
+        font-size: 1.35rem;
+      }
+
+      .board-center-stage {
+        padding-bottom: 8px;
+      }
+    }
+
+  
+  </style>
+</head>
+<body>
+  <div id="view-intro" class="app-view active">
+<!-- FONDO CON RAYOS DE COLOR -->
+  <div class="bg-stage">
+    <div class="bg-rays"></div>
+    <div class="bg-center-mask"></div>
+  </div>
+
+  <section id="screen-home">
+    <!-- 1. LOGOTIPO JUST ONE DE BORDE A BORDE -->
+    <div class="zone-logo">
+      <svg class="logo-svg" viewBox="0 0 680 410" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JUST ONE">
+        <defs>
+          <linearGradient id="g-j" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FFA518"/>
+            <stop offset="100%" stop-color="#E77308"/>
+          </linearGradient>
+          <linearGradient id="g-u" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F23590"/>
+            <stop offset="100%" stop-color="#C81469"/>
+          </linearGradient>
+          <linearGradient id="g-s" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1C91EE"/>
+            <stop offset="100%" stop-color="#0C66C2"/>
+          </linearGradient>
+          <linearGradient id="g-t" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#6DD128"/>
+            <stop offset="100%" stop-color="#3E9C0C"/>
+          </linearGradient>
+          <linearGradient id="g-o" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1E94F0"/>
+            <stop offset="100%" stop-color="#0B64BF"/>
+          </linearGradient>
+          <linearGradient id="g-n" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FFD41F"/>
+            <stop offset="100%" stop-color="#E7A400"/>
+          </linearGradient>
+          <linearGradient id="g-e" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8C49BD"/>
+            <stop offset="100%" stop-color="#622990"/>
+          </linearGradient>
+
+          <g id="letters-shape">
+            <!-- J -->
+            <g transform="translate(148, 118) rotate(-8)">
+              <path d="M 6 -68 H 46 V 16 C 46 50 23 68 -12 68 C -39 68 -56 52 -56 29 C -56 14 -45 5 -32 5 C -19 5 -11 13 -11 23 C -11 29 -8 32 -3 32 C 3 32 6 27 6 16 Z"/>
+            </g>
+            <!-- U -->
+            <g transform="translate(273, 112) rotate(-2)">
+              <path d="M -54 -66 H -12 V 10 C -12 23 -6 30 4 30 C 14 30 20 23 20 10 V -66 H 62 V 12 C 62 48 38 68 4 68 C -30 68 -54 48 -54 12 Z"/>
+            </g>
+            <!-- S -->
+            <g transform="translate(403, 112) rotate(2)">
+              <path d="M 48 -33 C 38 -41 21 -45 4 -45 C -8 -45 -15 -41 -15 -35 C -15 -28 -4 -25 14 -20 C 43 -13 60 2 60 27 C 60 54 35 70 -2 70 C -26 70 -48 63 -60 51 L -39 22 C -27 32 -12 37 2 37 C 14 37 21 33 21 27 C 21 20 10 17 -8 12 C -36 5 -54 -9 -54 -34 C -54 -59 -31 -74 5 -74 C 27 -74 47 -68 60 -57 Z"/>
+            </g>
+            <!-- T -->
+            <g transform="translate(530, 120) rotate(7)">
+              <path d="M -58 -66 H 58 V -31 H 21 V 66 H -21 V -31 H -58 Z"/>
+            </g>
+
+            <!-- O -->
+            <g transform="translate(208, 286) rotate(-6)">
+              <path fill-rule="evenodd" d="M 0 -74 C 44 -74 72 -44 72 0 C 72 44 44 74 0 74 C -44 74 -72 44 -72 0 C -72 -44 -44 -74 0 -74 Z M 0 -34 C -18 -34 -29 -21 -29 0 C -29 21 -18 34 0 34 C 18 34 29 21 29 0 C 29 -21 18 -34 0 -34 Z"/>
+            </g>
+            <!-- N -->
+            <g transform="translate(352, 280)">
+              <path d="M -58 -68 H -18 L 19 4 V -68 H 58 V 68 H 20 L -19 -6 V 68 H -58 Z"/>
+            </g>
+            <!-- E -->
+            <g transform="translate(490, 286) rotate(4)">
+              <path d="M -50 -68 H 48 V -35 H -8 V -14 H 40 V 17 H -8 V 35 H 50 V 68 H -50 Z"/>
+            </g>
+          </g>
+        </defs>
+
+        <!-- DESTELLOS LATERALES IZQUIERDOS -->
+        <path d="M 10 154 L 82 183 C 87 185 86 192 80 192 L 8 177 C 1 175 3 151 10 154 Z" fill="#EC2582"/>
+        <path d="M 4 214 L 80 212 C 86 212 87 219 81 221 L 8 237 C 1 238 -2 214 4 214 Z" fill="#FBBF13"/>
+        <path d="M 26 272 L 90 242 C 95 240 99 246 94 250 L 41 293 C 35 298 20 275 26 272 Z" fill="#188CE8"/>
+
+        <!-- DESTELLOS LATERALES DERECHOS -->
+        <path d="M 670 154 L 598 183 C 593 185 594 192 600 192 L 672 177 C 679 175 677 151 670 154 Z" fill="#68C826"/>
+        <path d="M 676 214 L 600 212 C 594 212 593 219 599 221 L 672 237 C 679 238 682 214 676 214 Z" fill="#F68B14"/>
+        <path d="M 654 272 L 590 242 C 585 240 581 246 586 250 L 639 293 C 645 298 660 275 654 272 Z" fill="#8242B2"/>
+
+        <!-- CONTORNO BLANCO GRUESO -->
+        <use href="#letters-shape" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="40" stroke-linejoin="round" stroke-linecap="round"/>
+
+        <!-- EXTRUSIÓN 3D INFERIOR -->
+        <g transform="translate(0, 12)">
+          <g transform="translate(148, 118) rotate(-8)">
+            <path d="M 6 -68 H 46 V 16 C 46 50 23 68 -12 68 C -39 68 -56 52 -56 29 C -56 14 -45 5 -32 5 C -19 5 -11 13 -11 23 C -11 29 -8 32 -3 32 C 3 32 6 27 6 16 Z" fill="#B55000" stroke="#B55000" stroke-width="6" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(273, 112) rotate(-2)">
+            <path d="M -54 -66 H -12 V 10 C -12 23 -6 30 4 30 C 14 30 20 23 20 10 V -66 H 62 V 12 C 62 48 38 68 4 68 C -30 68 -54 48 -54 12 Z" fill="#8E0848" stroke="#8E0848" stroke-width="6" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(403, 112) rotate(2)">
+            <path d="M 48 -33 C 38 -41 21 -45 4 -45 C -8 -45 -15 -41 -15 -35 C -15 -28 -4 -25 14 -20 C 43 -13 60 2 60 27 C 60 54 35 70 -2 70 C -26 70 -48 63 -60 51 L -39 22 C -27 32 -12 37 2 37 C 14 37 21 33 21 27 C 21 20 10 17 -8 12 C -36 5 -54 -9 -54 -34 C -54 -59 -31 -74 5 -74 C 27 -74 47 -68 60 -57 Z" fill="#064587" stroke="#064587" stroke-width="6" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(530, 120) rotate(7)">
+            <path d="M -58 -66 H 58 V -31 H 21 V 66 H -21 V -31 H -58 Z" fill="#256D04" stroke="#256D04" stroke-width="6" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(208, 286) rotate(-6)">
+            <path fill-rule="evenodd" d="M 0 -74 C 44 -74 72 -44 72 0 C 72 44 44 74 0 74 C -44 74 -72 44 -72 0 C -72 -44 -44 -74 0 -74 Z M 0 -34 C -18 -34 -29 -21 -29 0 C -29 21 -18 34 0 34 C 18 34 29 21 29 0 C 29 -21 18 -34 0 -34 Z" fill="#064587" stroke="#064587" stroke-width="6" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(352, 280)">
+            <path d="M -58 -68 H -18 L 19 4 V -68 H 58 V 68 H 20 L -19 -6 V 68 H -58 Z" fill="#B37900" stroke="#B37900" stroke-width="6" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(490, 286) rotate(4)">
+            <path d="M -50 -68 H 48 V -35 H -8 V -14 H 40 V 17 H -8 V 35 H 50 V 68 H -50 Z" fill="#421866" stroke="#421866" stroke-width="6" stroke-linejoin="round"/>
+          </g>
+        </g>
+
+        <!-- CARA FRONTAL CON DEGRADADO Y BISEL -->
+        <g stroke-width="5" stroke-linejoin="round">
+          <g transform="translate(148, 118) rotate(-8)">
+            <path d="M 6 -68 H 46 V 16 C 46 50 23 68 -12 68 C -39 68 -56 52 -56 29 C -56 14 -45 5 -32 5 C -19 5 -11 13 -11 23 C -11 29 -8 32 -3 32 C 3 32 6 27 6 16 Z" fill="url(#g-j)" stroke="#F68B14"/>
+          </g>
+          <g transform="translate(273, 112) rotate(-2)">
+            <path d="M -54 -66 H -12 V 10 C -12 23 -6 30 4 30 C 14 30 20 23 20 10 V -66 H 62 V 12 C 62 48 38 68 4 68 C -30 68 -54 48 -54 12 Z" fill="url(#g-u)" stroke="#E3247E"/>
+          </g>
+          <g transform="translate(403, 112) rotate(2)">
+            <path d="M 48 -33 C 38 -41 21 -45 4 -45 C -8 -45 -15 -41 -15 -35 C -15 -28 -4 -25 14 -20 C 43 -13 60 2 60 27 C 60 54 35 70 -2 70 C -26 70 -48 63 -60 51 L -39 22 C -27 32 -12 37 2 37 C 14 37 21 33 21 27 C 21 20 10 17 -8 12 C -36 5 -54 -9 -54 -34 C -54 -59 -31 -74 5 -74 C 27 -74 47 -68 60 -57 Z" fill="url(#g-s)" stroke="#147ED6"/>
+          </g>
+          <g transform="translate(530, 120) rotate(7)">
+            <path d="M -58 -66 H 58 V -31 H 21 V 66 H -21 V -31 H -58 Z" fill="url(#g-t)" stroke="#55B81A"/>
+          </g>
+          <g transform="translate(208, 286) rotate(-6)">
+            <path fill-rule="evenodd" d="M 0 -74 C 44 -74 72 -44 72 0 C 72 44 44 74 0 74 C -44 74 -72 44 -72 0 C -72 -44 -44 -74 0 -74 Z M 0 -34 C -18 -34 -29 -21 -29 0 C -29 21 -18 34 0 34 C 18 34 29 21 29 0 C 29 -21 18 -34 0 -34 Z" fill="url(#g-o)" stroke="#147ED6"/>
+          </g>
+          <g transform="translate(352, 280)">
+            <path d="M -58 -68 H -18 L 19 4 V -68 H 58 V 68 H 20 L -19 -6 V 68 H -58 Z" fill="url(#g-n)" stroke="#F7BA08"/>
+          </g>
+          <g transform="translate(490, 286) rotate(4)">
+            <path d="M -50 -68 H 48 V -35 H -8 V -14 H 40 V 17 H -8 V 35 H 50 V 68 H -50 Z" fill="url(#g-e)" stroke="#7B3EB0"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <!-- 2. BOTONES PRINCIPALES DE BORDE A BORDE -->
+    <div class="zone-main-buttons">
+      <button class="main-pill-btn guesser" onclick="openGuesser()">
+        <div class="pill-icon-box">
+          <svg viewBox="0 0 80 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M35 8C20.5 8 10 18.2 10 31.2C10 36.2 11.6 40.4 13.5 43.8L8.8 51.2C8 52.5 8.9 54.2 10.5 54.2H15.5V59.8C15.5 63.1 18.2 65.8 21.5 65.8H29.5V69H51.5V55.5C55.8 50.5 58.2 43.5 58.2 35C58.2 19.2 48.2 8 35 8Z" fill="#FFFFFF"/>
+            <path d="M29.5 25.2C29.5 21 33 17.8 37.8 17.8C42.6 17.8 46.2 20.9 46.2 25.1C46.2 28.4 44.2 30.4 41.2 32.1C39.2 33.3 38.4 34.4 38.4 36.6V37.6H33V36C33 32.6 34.5 30.8 37.2 29.2C39.6 27.8 40.6 26.8 40.6 25.1C40.6 23.4 39.3 22.3 37.4 22.3C35.5 22.3 34.2 23.5 34.2 25.4H29.5V25.2ZM35.7 41.2C37.7 41.2 39.2 42.7 39.2 44.7C39.2 46.7 37.7 48.2 35.7 48.2C33.7 48.2 32.2 46.7 32.2 44.7C32.2 42.7 33.7 41.2 35.7 41.2Z" fill="#1378D4"/>
+            <line x1="63.5" y1="24" x2="73" y2="19" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+            <line x1="65" y1="36" x2="75.5" y2="36" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+            <line x1="63.5" y1="48" x2="73" y2="53" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="pill-sep"></div>
+        <span class="pill-text">ADIVINADOR</span>
+      </button>
+
+      <button class="main-pill-btn board" onclick="openBoardFullscreen()">
+        <div class="pill-icon-box">
+          <svg viewBox="0 0 80 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="8" width="46" height="56" rx="7" fill="#FFFFFF"/>
+            <line x1="17" y1="20" x2="43" y2="20" stroke="#DF227D" stroke-width="4.2" stroke-linecap="round"/>
+            <line x1="17" y1="30" x2="39" y2="30" stroke="#DF227D" stroke-width="4.2" stroke-linecap="round"/>
+            <line x1="17" y1="40" x2="33" y2="40" stroke="#DF227D" stroke-width="4.2" stroke-linecap="round"/>
+            <line x1="17" y1="50" x2="29" y2="50" stroke="#DF227D" stroke-width="4.2" stroke-linecap="round"/>
+            <g transform="translate(55, 37) rotate(42)">
+              <rect x="-6.5" y="-21" width="13" height="32" rx="2.5" fill="#FFFFFF" stroke="#DF227D" stroke-width="3.2"/>
+              <line x1="-6.5" y1="-12" x2="6.5" y2="-12" stroke="#DF227D" stroke-width="3"/>
+              <polygon points="-6.5,11 6.5,11 0,23" fill="#FFFFFF" stroke="#DF227D" stroke-width="3" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </div>
+        <div class="pill-sep"></div>
+        <span class="pill-text">PIZARRA</span>
+      </button>
+    </div>
+
+    <!-- 3. FILA INFERIOR DE BORDE A BORDE -->
+    <div class="zone-bottom">
+      <div id="bottom-controls-row" class="bottom-grid">
+        <div class="cards-box">
+          <div class="cards-info">
+            <span class="cards-lbl">Cartas restantes:</span>
+            <span id="deck-counter-pill" class="cards-val">120 cartas</span>
+          </div>
+        </div>
+
+        <button id="btn-devil-toggle" class="devil-toggle-btn is-off" type="button" aria-pressed="false" aria-label="Activar o desactivar palabras del diablito" onclick="toggleDevilPack()">
+          <span class="devil-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Cuernos -->
+              <path d="M18 22C13 15 14 8 19 6C20 11 22 15 25 18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M46 22C51 15 50 8 45 6C44 11 42 15 39 18" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Cabeza -->
+              <circle cx="32" cy="35" r="18" fill="#FFFFFF"/>
+              <!-- Ojos pícaros -->
+              <ellipse cx="25.5" cy="33" rx="3.2" ry="3.8" fill="#1D283E"/>
+              <ellipse cx="38.5" cy="33" rx="3.2" ry="3.8" fill="#1D283E"/>
+              <!-- Cejas inclinadas -->
+              <line x1="21.5" y1="27.5" x2="29" y2="30.5" stroke="#1D283E" stroke-width="2.8" stroke-linecap="round"/>
+              <line x1="42.5" y1="27.5" x2="35" y2="30.5" stroke="#1D283E" stroke-width="2.8" stroke-linecap="round"/>
+              <!-- Sonrisa pícara -->
+              <path d="M23.5 41.5C26.5 46.5 37.5 46.5 40.5 41.5" stroke="#1D283E" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </button>
+
+        <button id="btn-reset-main" class="reset-box" type="button" aria-label="Reiniciar partida" onclick="showConfirm()">
+          <div class="reset-icon">
+            <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 26C13 17.7 19.7 11 28 11C34.1 11 39.3 14.6 41.7 19.8" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+              <polygon points="45,10 46,24 33,20" fill="#FFFFFF"/>
+              <path d="M43 30C43 38.3 36.3 45 28 45C21.9 45 16.7 41.4 14.3 36.2" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+              <polygon points="11,46 10,32 23,36" fill="#FFFFFF"/>
+            </svg>
+          </div>
+        </button>
+      </div>
+
+      <div id="confirm-bar" class="confirm-bar">
+        <span class="confirm-question">¿Reiniciar las 120 cartas?</span>
+        <div class="confirm-btns">
+          <button class="btn-c-yes" onclick="executeReset()">Sí</button>
+          <button class="btn-c-no" onclick="hideConfirm()">No</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <div id="view-adivinador" class="app-view">
+<div class="official-bg">
+    <div class="ray r1"></div>
+    <div class="ray r2"></div>
+    <div class="ray r3"></div>
+    <div class="ray r4"></div>
+    <div class="ray r5"></div>
+  </div>
+
+  <!-- PANTALLA 2: MODO ADIVINADOR -->
+  <section id="screen-guesser" class="screen">
+    <div class="header-controls">
+      <button class="btn-top-huge btn-home-big" onclick="adivGoHome()">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span>Inicio</span>
+      </button>
+      <div class="score-pills">
+        <div class="pill-stat deck">
+          <span class="lbl">Cartas</span>
+          <span class="val" id="stat-left">13</span>
+        </div>
+        <div class="pill-stat pts">
+          <span class="lbl">Puntos</span>
+          <span class="val" id="stat-score">0</span>
+        </div>
+      </div>
+      <button class="btn-top-huge" onclick="newRound()">Nueva<br>partida</button>
+    </div>
+
+    <div class="card-arena">
+      <div id="card-flipper" class="card-flipper" onclick="toggleFlip()">
+        <div class="official-card official-card-front">
+          <div class="official-row" data-idx="0">
+            <div class="tri-marker">
+              <svg viewBox="0 0 80 74">
+                <polygon points="4,4 76,4 40,70" fill="#F7C800" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+                <polygon points="8,7 72,7 40,65" fill="none" stroke="#D9AE00" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="tri-num">1</span>
+            </div>
+            <div class="word-box"><span class="word-label" id="word-0">---</span></div>
+          </div>
+
+          <div class="official-row" data-idx="1">
+            <div class="tri-marker">
+              <svg viewBox="0 0 80 74">
+                <polygon points="4,4 76,4 40,70" fill="#43B02A" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+                <polygon points="8,7 72,7 40,65" fill="none" stroke="#338C1F" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="tri-num">2</span>
+            </div>
+            <div class="word-box"><span class="word-label" id="word-1">---</span></div>
+          </div>
+
+          <div class="official-row" data-idx="2">
+            <div class="tri-marker">
+              <svg viewBox="0 0 80 74">
+                <polygon points="4,4 76,4 40,70" fill="#E62E8A" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+                <polygon points="8,7 72,7 40,65" fill="none" stroke="#BD1E6E" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="tri-num">3</span>
+            </div>
+            <div class="word-box"><span class="word-label" id="word-2">---</span></div>
+          </div>
+
+          <div class="official-row" data-idx="3">
+            <div class="tri-marker">
+              <svg viewBox="0 0 80 74">
+                <polygon points="4,4 76,4 40,70" fill="#0085CA" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+                <polygon points="8,7 72,7 40,65" fill="none" stroke="#00689E" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="tri-num">4</span>
+            </div>
+            <div class="word-box"><span class="word-label" id="word-3">---</span></div>
+          </div>
+
+          <div class="official-row" data-idx="4">
+            <div class="tri-marker">
+              <svg viewBox="0 0 80 74">
+                <polygon points="4,4 76,4 40,70" fill="#F37021" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+                <polygon points="8,7 72,7 40,65" fill="none" stroke="#CC5812" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              <span class="tri-num">5</span>
+            </div>
+            <div class="word-box"><span class="word-label" id="word-4">---</span></div>
+          </div>
+
+          <div class="card-tap-caption">Toca la carta para ocultarla o mostrarla</div>
+        </div>
+
+        <div class="official-card official-card-back">
+          <div class="back-box">
+            <div class="back-logo-wrap">
+              <svg class="back-logo-svg" viewBox="0 0 680 410" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JUST ONE">
+                <defs>
+                  <linearGradient id="adiv-g-j" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FFA518"/>
+                    <stop offset="100%" stop-color="#E77308"/>
+                  </linearGradient>
+                  <linearGradient id="adiv-g-u" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F23590"/>
+                    <stop offset="100%" stop-color="#C81469"/>
+                  </linearGradient>
+                  <linearGradient id="adiv-g-s" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#1C91EE"/>
+                    <stop offset="100%" stop-color="#0C66C2"/>
+                  </linearGradient>
+                  <linearGradient id="adiv-g-t" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#6DD128"/>
+                    <stop offset="100%" stop-color="#3E9C0C"/>
+                  </linearGradient>
+                  <linearGradient id="adiv-g-o" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#1E94F0"/>
+                    <stop offset="100%" stop-color="#0B64BF"/>
+                  </linearGradient>
+                  <linearGradient id="adiv-g-n" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FFD41F"/>
+                    <stop offset="100%" stop-color="#E7A400"/>
+                  </linearGradient>
+                  <linearGradient id="adiv-g-e" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#8C49BD"/>
+                    <stop offset="100%" stop-color="#622990"/>
+                  </linearGradient>
+
+                  <g id="adiv-letters-shape">
+                    <!-- J -->
+                    <g transform="translate(148, 118) rotate(-8)">
+                      <path d="M 6 -68 H 46 V 16 C 46 50 23 68 -12 68 C -39 68 -56 52 -56 29 C -56 14 -45 5 -32 5 C -19 5 -11 13 -11 23 C -11 29 -8 32 -3 32 C 3 32 6 27 6 16 Z"/>
+                    </g>
+                    <!-- U -->
+                    <g transform="translate(273, 112) rotate(-2)">
+                      <path d="M -54 -66 H -12 V 10 C -12 23 -6 30 4 30 C 14 30 20 23 20 10 V -66 H 62 V 12 C 62 48 38 68 4 68 C -30 68 -54 48 -54 12 Z"/>
+                    </g>
+                    <!-- S -->
+                    <g transform="translate(403, 112) rotate(2)">
+                      <path d="M 48 -33 C 38 -41 21 -45 4 -45 C -8 -45 -15 -41 -15 -35 C -15 -28 -4 -25 14 -20 C 43 -13 60 2 60 27 C 60 54 35 70 -2 70 C -26 70 -48 63 -60 51 L -39 22 C -27 32 -12 37 2 37 C 14 37 21 33 21 27 C 21 20 10 17 -8 12 C -36 5 -54 -9 -54 -34 C -54 -59 -31 -74 5 -74 C 27 -74 47 -68 60 -57 Z"/>
+                    </g>
+                    <!-- T -->
+                    <g transform="translate(530, 120) rotate(7)">
+                      <path d="M -58 -66 H 58 V -31 H 21 V 66 H -21 V -31 H -58 Z"/>
+                    </g>
+
+                    <!-- O -->
+                    <g transform="translate(208, 286) rotate(-6)">
+                      <path fill-rule="evenodd" d="M 0 -74 C 44 -74 72 -44 72 0 C 72 44 44 74 0 74 C -44 74 -72 44 -72 0 C -72 -44 -44 -74 0 -74 Z M 0 -34 C -18 -34 -29 -21 -29 0 C -29 21 -18 34 0 34 C 18 34 29 21 29 0 C 29 -21 18 -34 0 -34 Z"/>
+                    </g>
+                    <!-- N -->
+                    <g transform="translate(352, 280)">
+                      <path d="M -58 -68 H -18 L 19 4 V -68 H 58 V 68 H 20 L -19 -6 V 68 H -58 Z"/>
+                    </g>
+                    <!-- E -->
+                    <g transform="translate(490, 286) rotate(4)">
+                      <path d="M -50 -68 H 48 V -35 H -8 V -14 H 40 V 17 H -8 V 35 H 50 V 68 H -50 Z"/>
+                    </g>
+                  </g>
+                </defs>
+
+                <!-- DESTELLOS LATERALES IZQUIERDOS -->
+                <path d="M 10 154 L 82 183 C 87 185 86 192 80 192 L 8 177 C 1 175 3 151 10 154 Z" fill="#EC2582"/>
+                <path d="M 4 214 L 80 212 C 86 212 87 219 81 221 L 8 237 C 1 238 -2 214 4 214 Z" fill="#FBBF13"/>
+                <path d="M 26 272 L 90 242 C 95 240 99 246 94 250 L 41 293 C 35 298 20 275 26 272 Z" fill="#188CE8"/>
+
+                <!-- DESTELLOS LATERALES DERECHOS -->
+                <path d="M 670 154 L 598 183 C 593 185 594 192 600 192 L 672 177 C 679 175 677 151 670 154 Z" fill="#68C826"/>
+                <path d="M 676 214 L 600 212 C 594 212 593 219 599 221 L 672 237 C 679 238 682 214 676 214 Z" fill="#F68B14"/>
+                <path d="M 654 272 L 590 242 C 585 240 581 246 586 250 L 639 293 C 645 298 660 275 654 272 Z" fill="#8242B2"/>
+
+                <!-- CONTORNO BLANCO GRUESO -->
+                <use href="#adiv-letters-shape" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="40" stroke-linejoin="round" stroke-linecap="round"/>
+
+                <!-- EXTRUSIÓN 3D INFERIOR -->
+                <g transform="translate(0, 12)">
+                  <g transform="translate(148, 118) rotate(-8)">
+                    <path d="M 6 -68 H 46 V 16 C 46 50 23 68 -12 68 C -39 68 -56 52 -56 29 C -56 14 -45 5 -32 5 C -19 5 -11 13 -11 23 C -11 29 -8 32 -3 32 C 3 32 6 27 6 16 Z" fill="#B55000" stroke="#B55000" stroke-width="6" stroke-linejoin="round"/>
+                  </g>
+                  <g transform="translate(273, 112) rotate(-2)">
+                    <path d="M -54 -66 H -12 V 10 C -12 23 -6 30 4 30 C 14 30 20 23 20 10 V -66 H 62 V 12 C 62 48 38 68 4 68 C -30 68 -54 48 -54 12 Z" fill="#8E0848" stroke="#8E0848" stroke-width="6" stroke-linejoin="round"/>
+                  </g>
+                  <g transform="translate(403, 112) rotate(2)">
+                    <path d="M 48 -33 C 38 -41 21 -45 4 -45 C -8 -45 -15 -41 -15 -35 C -15 -28 -4 -25 14 -20 C 43 -13 60 2 60 27 C 60 54 35 70 -2 70 C -26 70 -48 63 -60 51 L -39 22 C -27 32 -12 37 2 37 C 14 37 21 33 21 27 C 21 20 10 17 -8 12 C -36 5 -54 -9 -54 -34 C -54 -59 -31 -74 5 -74 C 27 -74 47 -68 60 -57 Z" fill="#064587" stroke="#064587" stroke-width="6" stroke-linejoin="round"/>
+                  </g>
+                  <g transform="translate(530, 120) rotate(7)">
+                    <path d="M -58 -66 H 58 V -31 H 21 V 66 H -21 V -31 H -58 Z" fill="#256D04" stroke="#256D04" stroke-width="6" stroke-linejoin="round"/>
+                  </g>
+                  <g transform="translate(208, 286) rotate(-6)">
+                    <path fill-rule="evenodd" d="M 0 -74 C 44 -74 72 -44 72 0 C 72 44 44 74 0 74 C -44 74 -72 44 -72 0 C -72 -44 -44 -74 0 -74 Z M 0 -34 C -18 -34 -29 -21 -29 0 C -29 21 -18 34 0 34 C 18 34 29 21 29 0 C 29 -21 18 -34 0 -34 Z" fill="#064587" stroke="#064587" stroke-width="6" stroke-linejoin="round"/>
+                  </g>
+                  <g transform="translate(352, 280)">
+                    <path d="M -58 -68 H -18 L 19 4 V -68 H 58 V 68 H 20 L -19 -6 V 68 H -58 Z" fill="#B37900" stroke="#B37900" stroke-width="6" stroke-linejoin="round"/>
+                  </g>
+                  <g transform="translate(490, 286) rotate(4)">
+                    <path d="M -50 -68 H 48 V -35 H -8 V -14 H 40 V 17 H -8 V 35 H 50 V 68 H -50 Z" fill="#421866" stroke="#421866" stroke-width="6" stroke-linejoin="round"/>
+                  </g>
+                </g>
+
+                <!-- CARA FRONTAL CON DEGRADADO Y BISEL -->
+                <g stroke-width="5" stroke-linejoin="round">
+                  <g transform="translate(148, 118) rotate(-8)">
+                    <path d="M 6 -68 H 46 V 16 C 46 50 23 68 -12 68 C -39 68 -56 52 -56 29 C -56 14 -45 5 -32 5 C -19 5 -11 13 -11 23 C -11 29 -8 32 -3 32 C 3 32 6 27 6 16 Z" fill="url(#adiv-g-j)" stroke="#F68B14"/>
+                  </g>
+                  <g transform="translate(273, 112) rotate(-2)">
+                    <path d="M -54 -66 H -12 V 10 C -12 23 -6 30 4 30 C 14 30 20 23 20 10 V -66 H 62 V 12 C 62 48 38 68 4 68 C -30 68 -54 48 -54 12 Z" fill="url(#adiv-g-u)" stroke="#E3247E"/>
+                  </g>
+                  <g transform="translate(403, 112) rotate(2)">
+                    <path d="M 48 -33 C 38 -41 21 -45 4 -45 C -8 -45 -15 -41 -15 -35 C -15 -28 -4 -25 14 -20 C 43 -13 60 2 60 27 C 60 54 35 70 -2 70 C -26 70 -48 63 -60 51 L -39 22 C -27 32 -12 37 2 37 C 14 37 21 33 21 27 C 21 20 10 17 -8 12 C -36 5 -54 -9 -54 -34 C -54 -59 -31 -74 5 -74 C 27 -74 47 -68 60 -57 Z" fill="url(#adiv-g-s)" stroke="#147ED6"/>
+                  </g>
+                  <g transform="translate(530, 120) rotate(7)">
+                    <path d="M -58 -66 H 58 V -31 H 21 V 66 H -21 V -31 H -58 Z" fill="url(#adiv-g-t)" stroke="#55B81A"/>
+                  </g>
+                  <g transform="translate(208, 286) rotate(-6)">
+                    <path fill-rule="evenodd" d="M 0 -74 C 44 -74 72 -44 72 0 C 72 44 44 74 0 74 C -44 74 -72 44 -72 0 C -72 -44 -44 -74 0 -74 Z M 0 -34 C -18 -34 -29 -21 -29 0 C -29 21 -18 34 0 34 C 18 34 29 21 29 0 C 29 -21 18 -34 0 -34 Z" fill="url(#adiv-g-o)" stroke="#147ED6"/>
+                  </g>
+                  <g transform="translate(352, 280)">
+                    <path d="M -58 -68 H -18 L 19 4 V -68 H 58 V 68 H 20 L -19 -6 V 68 H -58 Z" fill="url(#adiv-g-n)" stroke="#F7BA08"/>
+                  </g>
+                  <g transform="translate(490, 286) rotate(4)">
+                    <path d="M -50 -68 H 48 V -35 H -8 V -14 H 40 V 17 H -8 V 35 H 50 V 68 H -50 Z" fill="url(#adiv-g-e)" stroke="#7B3EB0"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <p>Carta oculta · Toca para mostrar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-actions">
+      <button class="huge-action-btn success" onclick="resolveTurn('ok')">
+        <span>✔ Acierto</span>
+        <small>+1 punto</small>
+      </button>
+      <button class="huge-action-btn pass" onclick="resolveTurn('pass')">
+        <span>➔ Pasar</span>
+      </button>
+      <button class="huge-action-btn fail" onclick="resolveTurn('fail')">
+        <span>✖ Fallo</span>
+        <small>-1 carta</small>
+      </button>
+    </div>
+  </section>
+
+  <!-- CUADRO FINAL CENTRADO -->
+  <div id="results-modal" class="results-backdrop">
+    <div id="results-panel" class="results-panel">
+      <div class="results-top-group">
+        <div class="results-big-score"><span id="res-score">0</span><span class="score-slash">/13</span></div>
+        <div class="results-badge" id="res-rank">¡Puntuación perfecta!</div>
+        <p class="results-msg" id="res-desc">¿Podréis hacerlo otra vez?</p>
+      </div>
+      <div class="results-btn-stack">
+        <button class="btn-modal-action primary" onclick="newRound()">Nueva partida</button>
+        <button class="btn-modal-action secondary" onclick="adivGoHome()">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Ir a inicio</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <div id="view-pizarra" class="app-view">
+<div class="official-bg">
+    <div class="ray r1"></div>
+    <div class="ray r2"></div>
+    <div class="ray r3"></div>
+    <div class="ray r4"></div>
+    <div class="ray r5"></div>
+  </div>
+
+  <!-- PANTALLA 3: MODO PIZARRA -->
+  <section id="screen-board" class="screen">
+    <div class="board-topbar">
+      <button class="btn-top-huge" onclick="pizGoHome()">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span>Inicio</span>
+      </button>
+
+      <button class="btn-top-huge" onclick="clearBoardInput()">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="3 6 5 6 21 6"></polyline>
+          <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+          <line x1="10" y1="11" x2="10" y2="17"></line>
+          <line x1="14" y1="11" x2="14" y2="17"></line>
+        </svg>
+        <span>Borrar</span>
+      </button>
+    </div>
+
+    <div class="board-center-stage">
+      <div id="easel-box" class="easel-box" onclick="pizFocusAndFullscreen()">
+        <div class="clue-display-wrap">
+          <input id="clue-input" class="clue-input" type="text"
+                 name="just-one-clue" inputmode="text" enterkeyhint="done"
+                 autocomplete="off" autocorrect="off" autocapitalize="off"
+                 spellcheck="false" data-gramm="false" data-lt-tmp-id="false"
+                 placeholder="Escribe aquí tu pista..."
+                 oninput="fitClueToEasel()" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <span id="dom-ruler" style="position:fixed; left:-9999px; top:-9999px; visibility:hidden; white-space:nowrap; font-weight:900; pointer-events:none;"></span>
+  </div>
+
+  <script>
+
+(function() {
+  const ROUND_CARDS = 13;
+  const WORDS_PER_CARD = 5;
+  const STORAGE_KEY = "just_one_used_words_v15";
+  const EXCLUDED_CARDS_KEY = "just_one_excluded_cards_count_v15";
+  const DEVIL_ENABLED_KEY = "just_one_devil_enabled_v15";
+
+  const DEVIL_WORDS = ['Mierda', 'Prostitución', 'Preservativo', 'Profilaxis', 'Cocaína', 'Marihuana', 'Tabaco', 'Gonorrea', 'Clamidia', 'VIH', 'Tetas', 'Culo', 'Orgasmo', 'Lubricante', 'Masturbación', 'Orgía', 'Resaca', 'Diarrea', 'Pedro Sánchez', 'Jeffrey Epstein', 'Donald Trump', 'Núñez Feijóo', 'Francisco Franco', 'Adolf Hitler', 'Consolador', 'Nacho Vidal', 'Playboy', 'Pablo Escobar', 'Jordi ENP', 'Viagra', 'Popper', 'Heroína', 'Ayahuasca', 'Chupito', 'Camello', 'Stripper', 'Látigo', 'Kamasutra', 'Test de Embarazo', 'Aborto', 'Sexo', 'Transexual', 'Therian', 'Esnifar', 'Sífilis', 'Clítoris', 'Pedo', 'Orinar', 'Cagar', 'Menstruación'];
+
+  let memoryDevilEnabled = false;
+  function getDevilEnabled() {
+    try {
+      const raw = localStorage.getItem(DEVIL_ENABLED_KEY);
+      if (raw !== null) {
+        memoryDevilEnabled = raw === "1" || raw === "true";
+        return memoryDevilEnabled;
+      }
+    } catch (e) {}
+    return memoryDevilEnabled;
+  }
+
+  function setDevilEnabled(enabled) {
+    memoryDevilEnabled = Boolean(enabled);
+    try {
+      localStorage.setItem(DEVIL_ENABLED_KEY, memoryDevilEnabled ? "1" : "0");
+    } catch (e) {}
+    syncDevilButton();
+  }
+
+  function getActiveWordPool() {
+    const baseSet = new Set(BASE_WORDS);
+    const merged = [...BASE_WORDS];
+    if (getDevilEnabled()) {
+      for (const w of DEVIL_WORDS) {
+        if (!baseSet.has(w) && !merged.includes(w)) {
+          merged.push(w);
+        }
+      }
+    }
+    return merged;
+  }
+
+  function getTotalWordsCount() {
+    return getActiveWordPool().length;
+  }
+
+  function getTotalCardsCount() {
+    return Math.floor(getTotalWordsCount() / WORDS_PER_CARD);
+  }
+
+  function syncDevilButton() {
+    const btn = document.getElementById("btn-devil-toggle");
+    if (!btn) return;
+    const on = getDevilEnabled();
+    btn.classList.toggle("is-on", on);
+    btn.classList.toggle("is-off", !on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+
+  window.toggleDevilPack = function() {
+    const nextState = !getDevilEnabled();
+    setDevilEnabled(nextState);
+    // Reset used/excluded tracking cleanly so the active word pool & deck count stay in sync
+    setUsedWords([]);
+    setExcludedCardsCount(0);
+    if (queue.length > 0 || current) {
+      newRound();
+    }
+    updateDeckCounter();
+  };
+
+  let memoryUsed = [];
+  function getUsedWords() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const arr = JSON.parse(raw);
+        if (Array.isArray(arr)) {
+          memoryUsed = arr;
+          return arr;
+        }
+      }
+    } catch (e) {}
+    return memoryUsed;
+  }
+
+  function setUsedWords(arr) {
+    memoryUsed = arr;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(arr));
+    } catch (e) {}
+  }
+
+  let memoryExcludedCards = 0;
+  function getExcludedCardsCount() {
+    try {
+      const raw = localStorage.getItem(EXCLUDED_CARDS_KEY);
+      if (raw !== null) {
+        const num = parseInt(raw, 10);
+        if (!Number.isNaN(num) && num >= 0) {
+          memoryExcludedCards = Math.min(getTotalCardsCount(), num);
+          return memoryExcludedCards;
+        }
+      }
+    } catch (e) {}
+    // Fallback derived from used words if excluded counter wasn't explicitly set
+    const usedWords = getUsedWords();
+    return Math.min(getTotalCardsCount(), Math.floor(usedWords.length / WORDS_PER_CARD));
+  }
+
+  function setExcludedCardsCount(count) {
+    const clamped = Math.max(0, Math.min(getTotalCardsCount(), count));
+    memoryExcludedCards = clamped;
+    try {
+      localStorage.setItem(EXCLUDED_CARDS_KEY, String(clamped));
+    } catch (e) {}
+    updateDeckCounter();
+  }
+
+  function updateDeckCounter() {
+    const excluded = getExcludedCardsCount();
+    const cardsLeft = Math.max(0, getTotalCardsCount() - excluded);
+    const el = document.getElementById("deck-counter-pill");
+    if (el) {
+      el.textContent = `${cardsLeft} cartas`;
+    }
+  }
+
+  function showView(viewId) {
+    const target = document.getElementById(viewId);
+    document.querySelectorAll(".app-view").forEach(v => {
+      if (v.id !== viewId) {
+        v.classList.remove("active");
+      }
+    });
+    if (target) {
+      void target.offsetWidth;
+      target.classList.add("active");
+    }
+    if (viewId === "view-intro") {
+      updateDeckCounter();
+    }
+  }
+
+  // ================= INTRO LOGIC =================
+  window.showConfirm = function() {
+    const q = document.querySelector("#confirm-bar .confirm-question");
+    if (q) {
+      q.textContent = `¿Reiniciar las ${getTotalCardsCount()} cartas?`;
+    }
+    document.getElementById("bottom-controls-row").style.display = "none";
+    document.getElementById("confirm-bar").classList.add("open");
+  };
+
+  window.hideConfirm = function() {
+    document.getElementById("confirm-bar").classList.remove("open");
+    document.getElementById("bottom-controls-row").style.display = "flex";
+  };
+
+  window.executeReset = function() {
+    setUsedWords([]);
+    setExcludedCardsCount(0);
+    // Clear active round state without starting a new round automatically
+    queue = [];
+    current = null;
+    score = 0;
+    roundWordsSnapshot = [];
+    roundCardsCount = 0;
+    roundCompleted = false;
+    clearRoundState();
+    document.getElementById("results-modal").classList.remove("visible");
+    hideConfirm();
+    const pill = document.getElementById("deck-counter-pill");
+    pill.textContent = `¡${getTotalCardsCount()} cartas!`;
+    setTimeout(updateDeckCounter, 1800);
+  };
+
+  window.openGuesser = function() {
+    showView("view-adivinador");
+    if (!current && queue.length === 0) {
+      newRound();
+    } else {
+      syncHud();
+    }
+  };
+
+  window.openBoardFullscreen = function() {
+    showView("view-pizarra");
+    const docEl = document.documentElement;
+    const reqFs = docEl.requestFullscreen || docEl.webkitRequestFullscreen || docEl.msRequestFullscreen;
+    if (reqFs && !document.fullscreenElement && !document.webkitFullscreenElement) {
+      try {
+        const promise = reqFs.call(docEl);
+        if (promise && typeof promise.catch === "function") {
+          promise.catch(() => {});
+        }
+      } catch (e) {}
+    }
+    scheduleLayoutFit(120);
+  };
+
+  // ================= ADIVINADOR LOGIC =================
+  const BASE_WORDS = ["Pizza", "Huevo", "Chocolate", "Helado", "Hamburguesa", "Queso", "Plátano", "Sandía", "Fresa", "Limón", "Café", "Cerveza", "Vino", "Miel", "Pan", "Leche", "Manzana", "Paella", "Tortilla", "Jamón", "Gazpacho", "Churros", "Croquetas", "Espaguetis", "Sushi", "Taco", "Aguacate", "Cebolla", "Ajo", "Mostaza", "Kétchup", "Galleta", "Pastel", "Aceituna", "Fabada", "Horchata", "Sangría", "Cava", "Ramen", "Ceviche", "Kebab", "Burrito", "Brunch", "Palomitas", "Mosto", "Turrón", "Polvorón", "Mazapán", "Sidra", "Croissant", "Macarrones", "Batido", "Yogur", "Melón", "Pepino", "Tortitas", "Gofre", "Donut", "Magdalena", "Nachos", "Salsa", "Vinagre", "Aceite", "Gluten", "Colesterol", "Cafeína", "Glucosa", "Calorías", "Ayuno", "Payaso", "Pirata", "Fantasma", "Vampiro", "Bruja", "Zombi", "Momia", "Superhéroe", "Princesa", "Rey", "Reina", "Vaquero", "Astronauta", "Bombero", "Policía", "Médico", "Cocinero", "Batman", "Spiderman", "Superman", "Harry Potter", "Darth Vader", "Indiana Jones", "James Bond", "Barbie", "Pikachu", "Mario Bros", "Sherlock", "Picasso", "Dalí", "Cervantes", "Einstein", "Mozart", "Elvis", "Rosalía", "Rafa Nadal", "Fernando Alonso", "Pau Gasol", "Shakira", "Messi", "Cristiano", "Beyoncé", "Michael Jackson", "Freddie Mercury", "Madonna", "Taylor Swift", "Bad Bunny", "Ibai", "Chaplin", "Disney", "Velázquez", "Goya", "Gaudí", "Lorca", "Beethoven", "Cleopatra", "Napoleón", "Julio César", "Colón", "Vikingo", "Samurái", "Ninja", "Gladiador", "Faraón", "Don Quijote", "Sancho Panza", "Mago", "Mosquetero", "Arquitecto", "Arqueólogo", "Cirujano", "Juez", "Abogado", "Detective", "Espía", "Nómada", "Mecenas", "Cartero", "Jardinero", "Carpintero", "Cantante", "Playa", "Montaña", "Isla", "Desierto", "Selva", "Bosque", "Río", "Mar", "Castillo", "Circo", "Zoológico", "Museo", "Hospital", "Colegio", "Aeropuerto", "Estación", "Cine", "París", "Londres", "Nueva York", "Roma", "Egipto", "Japón", "Brasil", "México", "Italia", "Ibiza", "Sevilla", "Madrid", "Barcelona", "Venecia", "Hollywood", "Las Vegas", "Australia", "Grecia", "China", "India", "Pirámide", "Coliseo", "Torre Eiffel", "Chiringuito", "Sagrada Familia", "Alhambra", "Camino de Santiago", "Museo del Prado", "Muralla China", "Amazonas", "Everest", "Sahara", "Polo Norte", "Titanic", "Crucero", "Faro", "Frontera", "Aduana", "Oasis", "Acantilado", "Iceberg", "Pantano", "Cueva", "Cascada", "Géiser", "Archipiélago", "Península", "Bahía", "Horizonte", "Espejismo", "Charco", "Barranco", "Laguna", "Colina", "Prado", "Palmera", "Pino", "Trébol", "Navidad", "Halloween", "Cumpleaños", "Boda", "Carnaval", "Música", "Baile", "Canción", "Teatro", "Película", "Cuento", "Magia", "Regalo", "Fiesta", "Bandera", "Corona", "Espada", "Reyes Magos", "Nochevieja", "El Gordo", "San Fermín", "Fallas", "Feria de Abril", "La Tomatina", "Flamenco", "Tango", "Ópera", "Ballet", "Karaoke", "Eurovisión", "Pascua", "Semana Santa", "Disfraz", "Castañuelas", "Abanico", "Torero", "Siesta", "Tapas", "Botellón", "La Casa de Papel", "Juego de Tronos", "Stranger Things", "El Juego del Calamar", "Pasapalabra", "Horóscopo", "Himno", "Escudo", "Trofeo", "Medalla", "Antorcha", "Subasta", "Herencia", "Testamento", "Lotería", "Casino", "Póker", "Ruleta", "Maldición", "Milagro", "Karma", "Apocalipsis", "Souvenir", "Aniversario", "Etiqueta", "Censura", "Dominó", "Parchís", "Dado", "Carta", "Puzzle", "Chiste", "Piñata", "Confeti", "Aplauso", "Silbido", "Guiño", "Cosquillas", "Perro", "Gato", "León", "Tigre", "Elefante", "Jirafa", "Mono", "Oso", "Lobo", "Conejo", "Caballo", "Vaca", "Cerdo", "Delfín", "Tiburón", "Tortuga", "Mariposa", "Pingüino", "Ballena", "Pulpo", "Cangrejo", "Cocodrilo", "Serpiente", "Camaleón", "Cebra", "Hipopótamo", "Canguro", "Koala", "Panda", "Zorro", "Murciélago", "Búho", "Águila", "Abeja", "Pelícano", "Loro", "Araña", "Escorpión", "Caracol", "Mariquita", "Hormiga", "Volcán", "Terremoto", "Arcoíris", "Relámpago", "Trueno", "Nieve", "Lluvia", "Niebla", "Tornado", "Huracán", "Tsunami", "Eclipse", "Meteorito", "Cometa", "Galaxia", "Universo", "Estrella", "Luna", "Sol", "Coral", "Perla", "Concha", "Fósil", "Cactus", "Aurora boreal", "Marea", "Gravedad", "Fotosíntesis", "Clorofila", "Simbiosis", "Hibernación", "Extinción", "Evolución", "Sequía", "Girasol", "Rosa", "Margarita", "Seta", "Nido", "Colmena", "Huella", "Fútbol", "Baloncesto", "Tenis", "Natación", "Bicicleta", "Coche", "Avión", "Barco", "Tren", "Televisión", "Teléfono", "Ordenador", "Cámara", "Guitarra", "Piano", "Pelota", "Juego", "Real Madrid", "FC Barcelona", "WhatsApp", "Instagram", "TikTok", "YouTube", "Netflix", "Spotify", "Google", "WiFi", "Robot", "Cohete", "Submarino", "Helicóptero", "Moto", "Patinete", "Gimnasio", "ChatGPT", "Twitch", "Bizum", "AirFryer", "Meme", "Spoiler", "Selfie", "Hashtag", "Podcast", "Influencer", "Youtuber", "Streamer", "Dron", "Escape Room", "Ajedrez", "Monopoly", "Lego", "Crush", "Ghosting", "Hater", "Postureo", "Cringe", "Viral", "Black Friday", "Teletrabajo", "Ciberataque", "Código QR", "Satélite", "Telescopio", "Microscopio", "Batería", "Imán", "Brújula", "Inteligencia artificial", "Realidad virtual", "Criptomoneda", "Fake news", "Clonación", "ADN", "Radiación", "Teclado", "Pantalla", "Altavoz", "Enchufe", "Cable", "Bombilla", "Pilas", "Tornillo", "Clavo", "Lupa", "Libro", "Reloj", "Gafas", "Sombrero", "Zapato", "Llave", "Espejo", "Paraguas", "Mochila", "Maleta", "Cama", "Silla", "Mesa", "Puerta", "Ventana", "Vela", "Lámpara", "Tijeras", "Candado", "Alarma", "Sirena", "Semáforo", "Puente", "Túnel", "Escalera", "Martillo", "Linterna", "Termómetro", "Balanza", "Diamante", "Oro", "Plata", "Moneda", "Billete", "Pasaporte", "Mapa", "Caja fuerte", "Extintor", "Paracaídas", "Trampolín", "Tobogán", "Noria", "Tiovivo", "Laberinto", "Rompecabezas", "Origami", "Grafiti", "Escultura", "Tatuaje", "Peluca", "Maquillaje", "Perfume", "Collar", "Cicatriz", "Contraseña", "Hipoteca", "Testigo", "Secreto", "Mentira", "Sueño", "Pesadilla", "Insomnio", "Suerte", "Placebo", "Cuarentena", "Pandemia", "Adrenalina", "Nostalgia", "Claustrofobia", "Vértigo", "Risa", "Llanto", "Susto", "Calavera", "Rabia", "Vergüenza", "Hambre", "Sed", "Frío", "Calor", "Fiebre", "Bostezo", "Estornudo", "Mojo", "Guachinche", "Tenerife", "Gran Canaria", "Lanzarote", "Fuerteventura", "La Palma", "La Gomera", "El Hierro", "La Graciosa", "Pepe Benavente", "Quevedo", "Chago Melián", "Carne de fiesta", "Ropa vieja", "Gofio", "Guanche", "Romería", "Cachorro", "Baifo", "Chuletada", "Cubata", "Siam Park", "Loro Parque", "Folklore", "Timple", "Teide", "Barraquito", "Calima", "Murga", "Bienmesabe", "Papas arrugadas", "Clipper", "Tropical", "Dorada", "Drago", "Lucha canaria", "Arena", "Sal", "Azúcar", "Harina", "Arroz", "Pasta", "Sopa", "Ensalada", "Bocadillo", "Empanada", "Lentejas", "Garbanzos"];
+
+  const ROUND_STATE_KEY = "just_one_active_round_v15";
+
+  let queue = [];
+  let current = null;
+  let score = 0;
+  let roundWordsSnapshot = [];
+  let roundCardsCount = 0;
+  let roundCompleted = false;
+
+  function shuffle(arr) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function saveRoundState() {
+    const state = {
+      queue,
+      current,
+      score,
+      roundWordsSnapshot,
+      roundCardsCount,
+      roundCompleted,
+      isHidden: document.getElementById("card-flipper")
+        ? document.getElementById("card-flipper").classList.contains("is-hidden")
+        : false
+    };
+    try {
+      localStorage.setItem(ROUND_STATE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function clearRoundState() {
+    try {
+      localStorage.removeItem(ROUND_STATE_KEY);
+    } catch (e) {}
+  }
+
+  function loadRoundState() {
+    try {
+      const raw = localStorage.getItem(ROUND_STATE_KEY);
+      if (!raw) return false;
+      const st = JSON.parse(raw);
+      if (!st || typeof st !== "object") return false;
+
+      queue = Array.isArray(st.queue) ? st.queue : [];
+      current = st.current && Array.isArray(st.current.words) ? st.current : null;
+      score = typeof st.score === "number" && !Number.isNaN(st.score) ? st.score : 0;
+      roundWordsSnapshot = Array.isArray(st.roundWordsSnapshot) ? st.roundWordsSnapshot : [];
+      roundCardsCount = typeof st.roundCardsCount === "number" ? st.roundCardsCount : 0;
+      roundCompleted = Boolean(st.roundCompleted);
+
+      const flipper = document.getElementById("card-flipper");
+      if (flipper) {
+        flipper.classList.toggle("is-hidden", Boolean(st.isHidden));
+      }
+
+      if (current && Array.isArray(current.words)) {
+        for (let i = 0; i < 5; i++) {
+          const el = document.getElementById(`word-${i}`);
+          if (el) el.textContent = current.words[i] || "---";
+        }
+        syncHud();
+        if (roundCompleted) {
+          showResults(false);
+        } else {
+          document.getElementById("results-modal").classList.remove("visible");
+        }
+        return true;
+      }
+
+      if (roundCompleted) {
+        syncHud();
+        showResults(false);
+        return true;
+      }
+
+      return false;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function restoreUnplayedCards() {
+    // Kept for manual resets only; reloading no longer discards or restarts the round
+    if (roundCompleted) {
+      queue = [];
+      current = null;
+      return;
+    }
+    const unplayedWords = [];
+    if (current && current.words) {
+      unplayedWords.push(...current.words);
+    }
+    for (const card of queue) {
+      if (card && card.words) {
+        unplayedWords.push(...card.words);
+      }
+    }
+    if (unplayedWords.length > 0) {
+      const used = getUsedWords();
+      const updated = used.filter(w => !unplayedWords.includes(w));
+      setUsedWords(updated);
+      const playedCardsInThisRound = Math.max(0, roundCardsCount - (unplayedWords.length / WORDS_PER_CARD));
+      const prevExcluded = getExcludedCardsCount();
+      setExcludedCardsCount(Math.max(0, prevExcluded - Math.floor(playedCardsInThisRound)));
+    }
+    queue = [];
+    current = null;
+  }
+
+  window.adivGoHome = function() {
+    showView("view-intro");
+  };
+
+  window.newRound = function() {
+    document.getElementById("results-modal").classList.remove("visible");
+
+    const excludedNow = getExcludedCardsCount();
+    const availableCards = Math.max(0, getTotalCardsCount() - excludedNow);
+    const cardsInThisRound = availableCards >= ROUND_CARDS ? ROUND_CARDS : getTotalCardsCount();
+
+    if (availableCards < ROUND_CARDS) {
+      // If fewer than 13 non-excluded cards remain, start fresh pool
+      setUsedWords([]);
+      setExcludedCardsCount(0);
+    }
+
+    let used = getUsedWords();
+    const activePool = getActiveWordPool();
+    let available = activePool.filter(w => !used.includes(w));
+    const wordsNeeded = cardsInThisRound * WORDS_PER_CARD;
+
+    if (available.length < wordsNeeded) {
+      used = [];
+      available = shuffle(activePool);
+    } else {
+      available = shuffle(available);
+    }
+
+    const selectedWords = shuffle(available.slice(0, wordsNeeded));
+    roundWordsSnapshot = [...selectedWords];
+    roundCardsCount = cardsInThisRound;
+    roundCompleted = false;
+
+    setUsedWords([...used, ...selectedWords]);
+    setExcludedCardsCount(getExcludedCardsCount() + cardsInThisRound);
+
+    queue = [];
+    for (let i = 0; i < wordsNeeded; i += WORDS_PER_CARD) {
+      queue.push({
+        words: shuffle(selectedWords.slice(i, i + WORDS_PER_CARD))
+      });
+    }
+    queue = shuffle(queue);
+
+    score = 0;
+    drawCard();
+  };
+
+  function drawCard() {
+    document.getElementById("card-flipper").classList.remove("is-hidden");
+    if (queue.length === 0) {
+      current = null;
+      roundCompleted = true;
+      syncHud();
+      showResults(true);
+      return;
+    }
+    current = queue.shift();
+    for (let i = 0; i < 5; i++) {
+      document.getElementById(`word-${i}`).textContent = current.words[i];
+    }
+    syncHud();
+    saveRoundState();
+  }
+
+  function syncHud() {
+    document.getElementById("stat-left").textContent = queue.length + (current ? 1 : 0);
+    document.getElementById("stat-score").textContent = score;
+  }
+
+  window.toggleFlip = function() {
+    document.getElementById("card-flipper").classList.toggle("is-hidden");
+    saveRoundState();
+  };
+
+  window.resolveTurn = function(outcome) {
+    if (!current) return;
+    if (outcome === "ok") {
+      score += 1;
+    } else if (outcome === "fail") {
+      if (queue.length > 0) {
+        queue.shift();
+      } else {
+        score = Math.max(0, score - 1);
+      }
+    }
+    drawCard();
+  };
+
+  function showResults(shouldSave = true) {
+    document.getElementById("res-score").textContent = score;
+    const panel = document.getElementById("results-panel");
+
+    let rank = "";
+    let desc = "";
+    let bg = "#FFF9DB";
+    let accent = "#F7C800";
+    let text = "#1A1D24";
+    let badgeText = "#1A1D24";
+
+    if (score === 13) {
+      rank = "¡Puntuación perfecta!";
+      desc = "¿Podréis hacerlo otra vez?";
+      bg = "#FFF6CC";
+      accent = "#F7C800";
+      text = "#1A1D24";
+      badgeText = "#1A1D24";
+    } else if (score === 12) {
+      rank = "¡Increíble!";
+      desc = "Vuestros amigos deben de estar impresionados.";
+      bg = "#E3F7DF";
+      accent = "#43B02A";
+      text = "#114B08";
+      badgeText = "#FFFFFF";
+    } else if (score === 11) {
+      rank = "¡Genial!";
+      desc = "Esa es una puntuación que merece la pena celebrar.";
+      bg = "#DFF2FC";
+      accent = "#0085CA";
+      text = "#063F5E";
+      badgeText = "#FFFFFF";
+    } else if (score >= 9) {
+      rank = "Guau, no está nada mal";
+      desc = "¡Habéis conseguido una muy buena sintonía en equipo!";
+      bg = "#E7F6F5";
+      accent = "#14968A";
+      text = "#0C4A44";
+      badgeText = "#FFFFFF";
+    } else if (score >= 7) {
+      rank = "Estáis en la media";
+      desc = "¿Podéis hacerlo mejor?";
+      bg = "#FFF1E3";
+      accent = "#F37021";
+      text = "#5C2706";
+      badgeText = "#FFFFFF";
+    } else if (score >= 4) {
+      rank = "Es un buen comienzo";
+      desc = "¡Intentadlo otra vez!";
+      bg = "#FCE6F1";
+      accent = "#E62E8A";
+      text = "#590E34";
+      badgeText = "#FFFFFF";
+    } else {
+      rank = "Intentadlo una y otra vez";
+      desc = "La próxima ronda seguro que afináis más las pistas.";
+      bg = "#FDE7EC";
+      accent = "#E62E5C";
+      text = "#590E21";
+      badgeText = "#FFFFFF";
+    }
+
+    panel.style.setProperty("--tier-bg", bg);
+    panel.style.setProperty("--tier-accent", accent);
+    panel.style.setProperty("--tier-text", text);
+    panel.style.setProperty("--tier-badge-text", badgeText);
+
+    document.getElementById("res-rank").textContent = rank;
+    document.getElementById("res-desc").textContent = desc;
+    document.getElementById("results-modal").classList.add("visible");
+    if (shouldSave) saveRoundState();
+  }
+
+  // ================= PIZARRA LOGIC =================
+  const clueInput = document.getElementById("clue-input");
+  const easelBox = document.getElementById("easel-box");
+  const boardScreen = document.getElementById("screen-board");
+  const ruler = document.getElementById("dom-ruler");
+  let clueHasFocus = false;
+  let layoutTimer = null;
+  let lockedViewportHeight = null;
+  let lastOrientationKey = null;
+
+  function isBoardActive() {
+    const viewPizarra = document.getElementById("view-pizarra");
+    return Boolean(viewPizarra && viewPizarra.classList.contains("active"));
+  }
+
+  function getStableViewportHeight() {
+    const vvHeight = window.visualViewport ? window.visualViewport.height : 0;
+    const innerH = window.innerHeight || 0;
+    const clientH = document.documentElement ? document.documentElement.clientHeight : 0;
+    // Cuando el teclado está abierto en móvil, visualViewport.height baja; usamos el mayor para mantener estabilidad
+    if (clueHasFocus) {
+      return Math.max(lockedViewportHeight || 0, innerH, clientH, vvHeight);
+    }
+    return Math.max(innerH, clientH, vvHeight);
+  }
+
+  function lockBoardGeometry(forceRecalc = false) {
+    if (!isBoardActive()) return;
+    const h = getStableViewportHeight();
+    if (!h) return;
+
+    if (forceRecalc || !lockedViewportHeight) {
+      lockedViewportHeight = h;
+    } else if (!clueHasFocus && Math.abs(h - lockedViewportHeight) > 24) {
+      lockedViewportHeight = h;
+    }
+
+    if (boardScreen && lockedViewportHeight) {
+      const targetPx = Math.round(lockedViewportHeight) + "px";
+      if (boardScreen.style.height !== targetPx) {
+        boardScreen.style.height = targetPx;
+      }
+    }
+
+    if (window.scrollX !== 0 || window.scrollY !== 0) {
+      window.scrollTo(0, 0);
+    }
+    if (document.documentElement.scrollTop !== 0) {
+      document.documentElement.scrollTop = 0;
+    }
+    if (document.body.scrollTop !== 0) {
+      document.body.scrollTop = 0;
+    }
+  }
+
+  window.pizFocusAndFullscreen = function() {
+    if (!isBoardActive()) return;
+    lockBoardGeometry(false);
+    clueInput.focus({ preventScroll: true });
+    requestAnimationFrame(() => lockBoardGeometry(false));
+  };
+
+  window.pizGoHome = function() {
+    clearTimeout(layoutTimer);
+    clueHasFocus = false;
+    clueInput.blur();
+    // Borrar automáticamente la pizarra al salir a inicio
+    clueInput.value = "";
+    clueInput.style.fontSize = "";
+    if (boardScreen) boardScreen.style.height = "";
+    lockedViewportHeight = null;
+    lastOrientationKey = null;
+
+    const inFs = Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+    if (inFs) {
+      const exitFs = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen;
+      if (exitFs) {
+        try {
+          const p = exitFs.call(document);
+          if (p && typeof p.catch === "function") p.catch(() => {});
+        } catch (e) {}
+      }
+      setTimeout(() => {
+        showView("view-intro");
+      }, 120);
+    } else {
+      showView("view-intro");
+    }
+  };
+
+  window.clearBoardInput = function() {
+    clueInput.value = "";
+    clueInput.style.fontSize = "";
+    clueInput.focus({ preventScroll: true });
+    requestAnimationFrame(() => lockBoardGeometry(false));
+  };
+
+  window.fitClueToEasel = function() {
+    const text = clueInput.value;
+    if (!text) {
+      clueInput.style.fontSize = "";
+      return;
+    }
+
+    const wrap = clueInput.parentElement;
+    const availableWidth = Math.max(80, wrap.clientWidth - 20);
+    const availableHeight = Math.max(40, wrap.clientHeight - 20);
+
+    ruler.style.fontFamily = getComputedStyle(clueInput).fontFamily;
+    ruler.style.fontWeight = "900";
+    ruler.textContent = text;
+
+    let low = 28;
+    let high = Math.min(Math.floor(availableHeight * 0.85), 280);
+    let best = Math.min(availableHeight * 0.55, 64);
+
+    while (low <= high) {
+      const mid = Math.floor((low + high) / 2);
+      ruler.style.fontSize = mid + "px";
+      if (ruler.offsetWidth <= availableWidth && ruler.offsetHeight <= availableHeight) {
+        best = mid;
+        low = mid + 2;
+      } else {
+        high = mid - 2;
+      }
+    }
+
+    clueInput.style.fontSize = Math.max(28, best) + "px";
+  };
+
+  function scheduleLayoutFit(delay = 140, forceRecalc = false) {
+    if (!isBoardActive()) return;
+    clearTimeout(layoutTimer);
+    layoutTimer = setTimeout(() => {
+      if (!isBoardActive()) return;
+      lockBoardGeometry(forceRecalc);
+      requestAnimationFrame(() => {
+        if (!isBoardActive()) return;
+        lockBoardGeometry(false);
+        fitClueToEasel();
+      });
+    }, delay);
+  }
+
+  clueInput.addEventListener("focus", () => {
+    if (!isBoardActive()) return;
+    if (!lockedViewportHeight) {
+      lockedViewportHeight = getStableViewportHeight();
+    }
+    clueHasFocus = true;
+    lockBoardGeometry(false);
+    setTimeout(() => lockBoardGeometry(false), 60);
+    setTimeout(() => lockBoardGeometry(false), 240);
+  });
+
+  clueInput.addEventListener("blur", () => {
+    clueHasFocus = false;
+    if (!isBoardActive()) return;
+    // Al cerrar el teclado, reajustar altura una sola vez de forma estable sin saltitos
+    setTimeout(() => {
+      if (!isBoardActive() || clueHasFocus) return;
+      lockBoardGeometry(true);
+      fitClueToEasel();
+    }, 180);
+  });
+
+  const resizeObserver = new ResizeObserver(() => {
+    if (!isBoardActive()) return;
+    if (!clueHasFocus) {
+      scheduleLayoutFit(140, false);
+    } else {
+      // Con teclado abierto, ajustar el tamaño de fuente sin cambiar la altura fijada de la pizarra
+      requestAnimationFrame(() => fitClueToEasel());
+    }
+  });
+  resizeObserver.observe(easelBox);
+
+  window.addEventListener("resize", () => {
+    if (!isBoardActive()) return;
+    const orientKey = window.innerWidth > window.innerHeight ? "L" : "P";
+    const orientationChanged = lastOrientationKey !== null && lastOrientationKey !== orientKey;
+    lastOrientationKey = orientKey;
+
+    if (orientationChanged) {
+      lockedViewportHeight = null;
+      scheduleLayoutFit(200, true);
+      return;
+    }
+
+    if (!clueHasFocus) {
+      scheduleLayoutFit(140, true);
+    } else {
+      lockBoardGeometry(false);
+      requestAnimationFrame(() => fitClueToEasel());
+    }
+  });
+
+  window.addEventListener("orientationchange", () => {
+    lockedViewportHeight = null;
+    lastOrientationKey = null;
+    if (!isBoardActive()) return;
+    scheduleLayoutFit(260, true);
+  });
+
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", () => {
+      if (!isBoardActive()) return;
+      if (!clueHasFocus) {
+        scheduleLayoutFit(140, true);
+      } else {
+        // Evita saltos en iOS/Android cuando cambia visualViewport al abrir/cerrar teclado
+        requestAnimationFrame(() => fitClueToEasel());
+      }
+    });
+    window.visualViewport.addEventListener("scroll", () => {
+      if (!isBoardActive()) return;
+      if (window.scrollX !== 0 || window.scrollY !== 0) {
+        window.scrollTo(0, 0);
+      }
+    });
+  }
+
+  window.addEventListener("pageshow", () => {
+    loadRoundState();
+    updateDeckCounter();
+    lockedViewportHeight = null;
+    lastOrientationKey = null;
+    if (isBoardActive()) {
+      scheduleLayoutFit(90, true);
+    }
+  });
+
+  syncDevilButton();
+  loadRoundState();
+  updateDeckCounter();
+  scheduleLayoutFit(80);
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
+
+})();
+
+  </script>
+
+</body>
+</html>
